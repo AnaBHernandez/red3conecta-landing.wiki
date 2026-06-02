@@ -1,4 +1,3 @@
-```markdown
 # 📋 Tablero de Tareas y Sprints
 
 Este espacio detalla la descomposición de los **8 componentes clave** de la Landing Page de **Red3Conecta (ConnectaDona)** y su distribución temporal en 3 Sprints de desarrollo ágil.
