@@ -9,15 +9,17 @@ Este espacio detalla la descomposición de los **8 componentes clave** de la Lan
 
 | Componente Astro | Sprint | Asignado A | Criterios de Aceptación (DoD) |
 | :--- | :---: | :--- | :--- |
-| **`Layout.astro` + Base CSS** | Sprint 1 | @AnaBHernandez | Etiquetas semánticas HTML5 completas, configuración de variables `:root` (colores crema y marrón del Figma) e inyección de i18n base. |
-| **`Navbar.astro`** | Sprint 1 | @AnaBHernandez | Menú responsivo (móvil/escritorio), accesibilidad WCAG AA en enlaces y selector de idioma (CA/ES). |
-| **`Footer.astro`** | Sprint 1 | @Cynthia | Estructura de cierre con créditos institucionales (Factoría F5, Fundació Formació i Treball, UNADA), enlaces legales y redes sociales. |
-| **`Hero.astro`** | Sprint 2 | @AnaBHernandez | Sección principal llamativa con los copys oficiales en catalán, botones interactivos con microanimaciones y optimización de imágenes pesadas. |
-| **`About.astro`** | Sprint 2 | @Cynthia | Sección explicativa de la propuesta de valor con grid limpio y espaciados simétricos en CSS Puro. |
-| **`Challenges.astro`** | Sprint 2 | @Paula | Bloque visual enfocado en los problemas del tercer sector que ConnectaDona resuelve. Enfoque UX centrado en la lectura cómoda. |
-| **`Ally.astro`** | Sprint 2 | @Paula | Sección interactiva o de testimonios/alianzas. Validación estricta de contraste texto-fondo. |
-| **`Ecosystem.astro`** | Sprint 3 | @Jessica | Red modular que representa la infraestructura conectada. Carga diferida de recursos para optimizar rendimiento. |
-| **`Partners.astro`** | Sprint 3 | @Jessica | Logotipos de los financiadores y entidades aliadas organizados de forma responsiva sin deformación de imágenes. |
+| **`Layout.astro` + Base CSS** | Sprint 1 | @AnaBHernandez | Esqueleto semántico HTML5, configuración de variables `:root` (colores crema y marrón) e inicialización del sistema i18n base. |
+| **`Navbar.astro`** | Sprint 1 | @AnaBHernandez | Menú responsivo fijo (móvil/escritorio), accesibilidad WCAG AA en enlaces y selector activo de idioma (CA/ES) con textos oficiales. |
+| **`Footer.astro`** | Sprint 1 | @Cynthia | Estructura de cierre con créditos institucionales (Factoría F5, Fundació Formació i Treball, UNADA), enlaces legales en columnas y estados activos. |
+| **`Hero.astro`** | Sprint 2 | @AnaBHernandez | Sección de impacto principal con imágenes optimizadas, Media Queries y los dos botones interactivos con sus copys: "Participa ahora" y "Saber más". |
+| **`About.astro`** | Sprint 2 | @Cynthia | Sección explicativa "Per què ConnectaDona" estructurada con un grid limpio, espaciados simétricos y uso de la etiqueta `<blockquote>`. |
+| **`Challenges.astro`** | Sprint 2 | @Paula | Bloque visual de las tarjetas de los desafíos del tercer sector. Enfoque UX centrado en lectura cómoda, bordes y sombras con CSS Puro. |
+| **`Ally.astro`** | Sprint 2 | @Paula | Sección informativa "ConnectaDona la teva aliada digital", integración de iconos/gráficos descriptivos y transiciones de interacción nativas en CSS. |
+| **`Ecosystem.astro`** | Sprint 3 | @Jessica | Contenedor de la red modular de innovación social. Aplicación de estados `:hover` interactivos y carga diferida (lazy loading). |
+| **`Partners.astro`** | Sprint 3 | @Jessica | Bloque de datos de impacto (KPIs) y rejilla flexible (`flex-wrap` o Grid) de logotipos colaboradores organizados de forma responsiva sin deformación. |
 
-## 🧪 Control de Calidad y Despliegue (QA Global)
-Al finalizar el Sprint 3, **todo el equipo** participará en la auditoría multi-dispositivo y responsive en entornos móviles bajo la supervisión de Jessica para asegurar una puntuación óptima en Lighthouse de rendimiento y accesibilidad antes del merge definitivo a `main`.
+## 🧪 Control de Calidad, Flujo de Revisión y Despliegue (QA Global)
+- **Gobernanza de Componentes:** Cada desarrolladora es dueña absoluta del ciclo de su bloque, asumiendo su maquetación, sus estilos encapsulados en CSS Puro y la integración bilingüe de los copys oficiales (Catalán/Castellano) extraídos del documento de contenidos.
+- **Rol de Revisora (QA):** Al finalizar un componente, se moverá a la columna **En revisión**. @Jessica auditará de manera estricta el cumplimiento de la accesibilidad, el responsive y el i18n antes de autorizar el paso definitivo a la columna **Hecho**.
+- **Cierre del Proyecto:** Durante el Sprint 3, @AnaBHernandez coordinará la resolución de bugs, gestionará los Pull Requests de `dev` a `main` y ejecutará el despliegue automático en la plataforma de producción.
