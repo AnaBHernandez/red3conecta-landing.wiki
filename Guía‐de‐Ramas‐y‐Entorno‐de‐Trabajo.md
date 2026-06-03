@@ -79,14 +79,9 @@ Queda completamente **prohibido** el uso de utilidades como Tailwind, Bootstrap 
 - Mantener estilos modulares y reutilizables
 
 ### Estrategia i18n (Idiomas)
-
-La maquetación base y los textos se implementarán utilizando archivos de traducción:
-
-- **Idioma primario:** Catalán (`ca.json`)
-- **Idioma secundario:** Castellano (`es.json`)
-
-**⚠️ Importante:** No escribas textos planos ('hardcoded') en los componentes `.astro`. Usa siempre las claves de traducción.
-
+Siguiendo las instrucciones oficiales de gobernanza y las directrices del cliente (Jesús Rivera), la landing page se implementará bajo una **estrategia unilingüe exclusiva en Catalán**.
+- **Archivo base:** `src/i18n/ca.json` (Contiene el 100% de los textos unificados).
+- **Línea Roja:** Queda estrictamente prohibido escribir texto plano (*hardcoded*) directamente en los componentes de Astro. Todas las cadenas de texto del layout, la navbar, el footer y las secciones se deben consumir llamando a las claves del archivo de traducción en catalán.
 ---
 
 **Última actualización:** Mayo 2026
