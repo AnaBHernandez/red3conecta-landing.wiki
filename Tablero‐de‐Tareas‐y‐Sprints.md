@@ -5,19 +5,19 @@ Este espacio detalla la descomposición de los **8 componentes clave** de la Lan
 ## 🗺️ Ciclo de Vida del Proyecto
 [Reserva / Backlog] ──> [Listo] ──> [En Curso] ──> [En Revisión] ──> [Hecho (Merged)]
 
-## 🚀 Desglose de Componentes y Responsabilidades
+## 🚀 Desglose de Componentes y Responsabilidades (Actualizado)
 
 | Componente Astro | Sprint | Asignado A | Criterios de Aceptación (DoD) |
 | :--- | :--- | :--- | :--- |
 | **`Layout.astro + Base CSS`** | Sprint 1 | @AnaBHernandez | Esqueleto semántico HTML5, configuración de variables root (colores crema y marrón) e inicialización del sistema i18n en catalán. |
-| **`Navbar.astro`** | Sprint 1 | @AnaBHernandez | Menú responsivo fijo (móvil/escritorio), accesibilidad WCAG AA en enlaces e integración dinámica con los copys de ca.json. |
-| **`Footer.astro`** | Sprint 1 | Cintia (@Zebdon) | Estructura de pie de página modular con créditos institucionales (Factoría F5, Fundació Formació i Treball, UNADA), enlaces de redes e integración de los copys oficiales en catalán desde el json. |
+| **`Navbar.astro`** | Sprint 1 | Cintia (@Zebdon) | Menú responsivo fijo (móvil/escritorio), accesibilidad WCAG AA en enlaces e integración dinámica con los copys de ca.json. |
+| **`Footer.astro`** | Sprint 1 | Cintia (@Zebdon) | Estructura de pie de página modular con créditos institucionales (Factoría F5, Fundació Formació i Treball), enlaces e integración de copys desde el json. |
 | **`Hero.astro`** | Sprint 2 | @AnaBHernandez | Sección de impacto principal con imágenes optimizadas, Media Queries y los dos botones interactivos con sus copys: "Participa ahora" y "Saber más". |
-| **`About.astro`** | Sprint 2 | Cintia (@Zebdon) | Sección explicativa "Per què ConnectaDona" estructurada con un grid limpio, espaciados simétricos, uso de la etiqueta `<blockquote>` y CSS puro sin frameworks. |
+| **`About.astro`** | Sprint 2 | @AnaBHernandez | Sección explicativa "Per què ConnectaDona" estructurada con un grid limpio, espaciados simétricos, uso de la etiqueta `<blockquote>` y CSS puro. |
 | **`Challenges.astro`** | Sprint 2 | @Paula | Bloque visual de las tarjetas de los desafíos del tercer sector. Enfoque UX centrado en lectura cómoda, bordes y sombras con CSS Puro. |
 | **`Ally.astro`** | Sprint 2 | @Paula | Sección informativa "ConnectaDona la teva aliada digital", integración de iconos/gráficos descriptivos y transiciones de interacción nativas en CSS. |
-| **`Ecosystem.astro`** | Sprint 3 | @Jessica | Contenedor de la red modular de innovación social. Aplicación de estados `:hover` interactivos y carga diferida (lazy loading). |
-| **`Partners.astro`** | Sprint 3 | @Jessica | Bloque de datos de impacto (KPIs) y rejilla flexible (`flex-wrap` o Grid) de logotipos colaboradores organizados de forma responsiva sin deformación. |
+| **`Ecosystem.astro`** | Sprint 3 | @Jessica | Contenedor de la red modular de innovación social con la llamada a la acción. Aplicación de estados `:hover` interactivos en botones "Solicitar Demo" y "Sumarse". |
+| **`Partners.astro`** | Sprint 3 | @Jessica | Bloque de logotipos colaboradores ("Impulsado para el Tercer Sector") organizado en una rejilla flexible (`flex-wrap` o Grid) responsiva sin deformación. |
 
 ## 🧪 Control de Calidad, Flujo de Revisión y Despliegue (QA Global)
 - **Gobernanza de Componentes:** Cada desarrolladora es dueña absoluta del ciclo de su bloque, asumiendo su maquetación, sus estilos encapsulados en CSS Puro y la integración exclusiva de los copys oficiales en catalán extraídos del diccionario unilingüe (`ca.json`).
