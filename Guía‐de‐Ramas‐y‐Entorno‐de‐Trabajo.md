@@ -35,18 +35,56 @@ npm install
 ## 2. Política de Ramas (Git Flow Simplificado)
 
 | Rama | Descripción |
-|------|---|
+|---|---|
 | **main** | Rama sagrada de producción. **PROHIBIDO** hacer commits directos o push aquí. |
 | **dev** | Rama de integración donde se unifica el trabajo de los Sprints. |
 | **feature/*** | Ramas de funcionalidad. Cada componente se programa en una rama independiente nacida de `dev`. |
 
-### Formato de Nombres de Features
-feature/nombre-componente
-**Ejemplos:** `feature/hero`, `feature/navbar`, `feature/footer`
+---
+
+## 3. 📋 Asignación de Ramas por Tarea del Backlog
+
+Busca tu nombre en la lista para revisar tus tareas asignadas en el Backlog y copia el comando exacto en tu terminal para crear la rama de trabajo correspondiente:
+
+### 👩‍💻 Ana Belén (Scrum Master & Integración)
+
+| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+|---|---|---|
+| #13 | [TASK] Componente Navbar.astro - Maquetación, Estilos e i18n (Sprint 1) | 🟢 FUSIONADO EN DEV (PR #28) |
+| #12 | [TASK] Inicialización del Entorno, Layout.astro y Base CSS (Sprint 1) | 🟢 COMPLETADO EN DEV |
+| #19 | [TASK] Componente Hero.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/hero` |
+| #23 | [TASK] Control de Calidad y Revisión de Secciones Centrales (Sprint 2) | `git checkout -b feature/qa-sprint2` |
+| #27 | [TASK] Gestión de Integración, Git Merges y Despliegue en Producción (Sprint 3) | `git checkout -b feature/git-merge-main` |
+
+### 👩‍💻 Cintia (Desarrolladora Frontend)
+
+| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+|---|---|---|
+| #14 | [TASK] Componente Footer.astro - Maquetación, Estilos e i18n (Sprint 1) | `git checkout -b feature/footer` |
+| #20 | [TASK] Componente About.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/about` |
+
+### 👩‍💻 Paula (Gestora de Proyecto & Diseño)
+
+| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+|---|---|---|
+| #17 | [TASK] Extracción, Optimización de Gráficos y Guía Visual del Figma (Sprint 1) | `git checkout -b feature/figma-assets` |
+| #21 | [TASK] Componente Challenges.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/challenges` |
+| #22 | [TASK] Componente Ally.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/ally` |
+| #26 | [TASK] Gestión de Recursos de Marca y Apoyo en Testeo Visual (Sprint 3) | `git checkout -b feature/brand-visual-test` |
+
+### 👩‍💻 Jessica (Desarrolladora Frontend & QA)
+
+| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+|---|---|---|
+| #18 | [TASK] Diseño del Plan de Pruebas Base y Criterios WCAG AA (Sprint 1) | `git checkout -b feature/qa-plan-wcag` |
+| #24 | [TASK] Componente Ecosystem.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/ecosystem` |
+| #25 | [TASK] Componente Partners.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/partners` |
+
+**Nota:** Recuerda ejecutar siempre `git checkout dev` y `git pull origin dev` antes de lanzar el comando de tu rama para asegurarte de que naces desde la base limpia y actualizada.
 
 ---
 
-## 3. Flujo de Trabajo Diario
+## 4. Flujo de Trabajo Diario
 
 ```bash
 # 1. Actualizar la rama dev
@@ -54,35 +92,39 @@ git checkout dev
 git pull origin dev
 
 # 2. Crear tu rama de trabajo
-git checkout -b feature/mi-componente
+# (Busca tu comando personalizado en las tablas del Punto 3)
+git checkout -b feature/tu-rama-asignada
 
 # 3. Hacer cambios y guardar
 git add .
 git commit -m "feat: descripción atómica del componente"
 
 # 4. Subir tu rama a GitHub
-git push origin feature/mi-componente
+git push origin feature/tu-rama-asignada
 ```
 
-**Nota:** Al terminar, abre un **Pull Request (PR)** apuntando hacia la rama `dev` para que sea revisado.
+**Nota:** Al terminar, abre una **Pull Request (PR)** apuntando hacia la rama `dev` para coordinar la revisión conjunta con la Scrum Master.
 
 ---
 
-## 4. Líneas Rojas del Desarrollo Visual
+## 5. Líneas Rojas del Desarrollo Visual
 
-### CSS Puro Obligatorio
+### 🎨 CSS Puro Obligatorio
 
-Queda completamente **prohibido** el uso de utilidades como Tailwind, Bootstrap o Sass.
+Queda **completamente prohibido** el uso de utilidades como Tailwind, Bootstrap o Sass.
 
 - Todo el diseño se estructurará con archivos `.css` nativos
 - Usar variables globales en `:root`
 - Mantener estilos modulares y reutilizables
 
-### Estrategia i18n (Idiomas)
-Siguiendo las instrucciones oficiales de gobernanza y las directrices del cliente (Jesús Rivera), la landing page se implementará bajo una **estrategia unilingüe exclusiva en Catalán**.
-- **Archivo base:** `src/i18n/ca.json` (Contiene el 100% de los textos unificados).
-- **Línea Roja:** Queda estrictamente prohibido escribir texto plano (*hardcoded*) directamente en los componentes de Astro. Todas las cadenas de texto del layout, la navbar, el footer y las secciones se deben consumir llamando a las claves del archivo de traducción en catalán.
+### 🌐 Estrategia i18n (Idiomas)
+
+Siguiendo las instrucciones oficiales de gobernanza y las directrices del cliente (Jesús Rivera), la landing page se implementará bajo una estrategia **unilingüe exclusiva en Catalán**.
+
+- **Archivo base:** `src/i18n/ca.json` (Contiene el 100% de los textos unificados)
+- **Línea Roja:** Queda **estrictamente prohibido** escribir texto plano (hardcoded) directamente en los componentes de Astro
+- Todas las cadenas de texto del layout, navbar, footer y secciones se deben conocer llamando a las claves del archivo de traducción en catalán
+
 ---
 
-**Última actualización:** Mayo 2026
-
+**Última actualización:** Junio 2026
