@@ -6,18 +6,12 @@ Aquí encontrarás toda la información necesaria para configurar tu entorno, se
 
 ---
 
-## 🗺️ Índice de Documentación
-
+## 🔗 Índice de Documentación
 Selecciona la sección que necesites consultar para trabajar en tus tareas asignadas:
 
-### 1. 🌿 [Guía de Ramas y Entorno de Trabajo](Guía-de-Ramas-y-Entorno-de-Trabajo)
-* Consulta cómo debes nombrar tu rama (`feature/nombre-componente`).
-* Pasos exactos para clonar el proyecto y situarte en la rama `dev` (tanto en Windows como en Ubuntu).
-* Normas sobre el uso exclusivo de CSS Puro y maquetación en Catalán.
-
-### 2. 📋 [Tablero de Tareas y Sprints](Tablero-de-Tareas-y-Sprints) *(Próximamente)*
-* Desglose de los 8 componentes de la landing page.
-* Criterios de aceptación visuales y asignación por compañera.
+1. **[Guía de Ramas y Entorno de Trabajo](Guia-de-Ramas-y-Entorno-de-Trabajo)**: Configuración del repositorio local en Ubuntu/Windows, política de ramas Git Flow y estándares visuales.
+2. **[Tablero de Tareas y Sprints](Tablero-de-Tareas-y-Sprints)**: Desglose de los 8 componentes de la landing page, asignaciones y criterios de aceptación (DoD).
+3. **[Política de Trazabilidad y Gestión de Documentos](Política-de-Trazabilidad-y-Gestión-de-Documentos)**: Reglas de uso para `spec.md`, Git Log automático y `PRODUCT_LOG.md`.
 
 ---
 
