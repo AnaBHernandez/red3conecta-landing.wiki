@@ -8,11 +8,10 @@ Aquí encontrarás toda la información necesaria para configurar tu entorno, se
 
 ## 🔗 Índice de Documentación
 
-Selecciona la sección que necesites consultar para trabajar en tus tareas asignadas:
-
-- **[Guía de Ramas y Entorno de Trabajo](#guía-de-ramas-y-entorno-de-trabajo)** — Configuración del repositorio local en Ubuntu/Windows, política de ramas Git Flow, contratos de Props, tokens y estándares visuales.
-- **[Tablero de Tareas y Sprints](#tablero-de-tareas-y-sprints)** — Desglose de los 8 componentes de la landing page, asignaciones y criterios de aceptación (DoD).
-- **[Política de Trazabilidad](#política-de-trazabilidad-y-gestión-de-documentos)** — Reglas de uso para spec.md, Git Log automatizado y PRODUCT_LOG.md.
+- **[Guía de Ramas y Entorno de Trabajo](#guía-de-ramas-y-entorno-de-trabajo)**
+- **[Tablero de Tareas y Sprints](#tablero-de-tareas-y-sprints)**
+- **[QA Funcional y Política de Trazabilidad](#qa-funcional-en-entorno-local)**
+- **[Auditoría de Rendimiento (Yellow Lab Tools)](#-auditoría-de-rendimiento-yellow-lab-tools)**
 
 ---
 
@@ -21,9 +20,9 @@ Selecciona la sección que necesites consultar para trabajar en tus tareas asign
 | Nombre | Rol Institucional | Responsabilidad en el Sprint |
 |---|---|---|
 | Paula | Gestora de Proyecto | Coordinación general, plazos de entrega y QA Funcional. |
-| Ana Belén | Scrum Master | Facilitadora del equipo, Git, Integración y QA Funcional. |
+| Ana Belén | Scrum Master | Facilitadora del equipo, Git, Integración, Auditoría de Código y QA Funcional. |
 | Cintia | Desarrolladora Frontend | Maquetación de componentes visuales asignados. |
-| Jessica | Desarrolladora Frontend & QA | Maquetación de componentes visuales y Auditoría Técnica WCAG AA. |
+| Jessica | Desarrolladora Frontend | Maquetación de componentes visuales asignados. |
 
 ---
 
@@ -67,43 +66,40 @@ npm install
 
 ### 3. 📋 Asignación de Ramas por Tarea del Backlog
 
-Busca tu nombre en la lista para revisar tus tareas asignadas en el Backlog y copia el comando exacto en tu terminal para crear la rama de trabajo correspondiente:
-
 #### 👩‍💻 Ana Belén (Scrum Master & Integración)
 
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+| ID Task | Tarea Oficial | Estado / Comando |
 |---|---|---|
-| #13 | [TASK] Componente Navbar.astro - Maquetación, Estilos e i18n (Sprint 1) | 🟢 FUSIONADO EN DEV (PR #28) |
-| #12 | [TASK] Inicialización del Entorno, Layout.astro y Base CSS (Sprint 1) | 🟢 COMPLETADO EN DEV |
-| #19 | [TASK] Componente Hero.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/hero` |
-| #23 | [TASK] Control de Calidad y Revisión de Secciones Centrales (Sprint 2) | `git checkout -b feature/qa-sprint2` |
-| #27 | [TASK] Gestión de Integración, Git Merges y Despliegue en Producción (Sprint 3) | `git checkout -b feature/git-merge-main` |
+| #13 | Navbar.astro - Sprint 1 | 🟢 FUSIONADO (PR #28) |
+| #12 | Layout.astro + Base CSS - Sprint 1 | 🟢 COMPLETADO |
+| #19 | Hero.astro - Sprint 2 | `git checkout -b feature/hero` |
+| #23 | QA Sprint 2 | `git checkout -b feature/qa-sprint2` |
+| #27 | Git Merges + Despliegue - Sprint 3 | `git checkout -b feature/git-merge-main` |
 
 #### 👩‍💻 Cintia (Desarrolladora Frontend)
 
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+| ID Task | Tarea Oficial | Estado / Comando |
 |---|---|---|
-| #14 | [TASK] Componente Footer.astro - Maquetación, Estilos e i18n (Sprint 1) | `git checkout -b feature/footer` |
-| #20 | [TASK] Componente About.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/about` |
+| #14 | Footer.astro - Sprint 1 | `git checkout -b feature/footer` |
+| #20 | About.astro - Sprint 2 | `git checkout -b feature/about` |
 
 #### 👩‍💻 Paula (Gestora de Proyecto & Diseño)
 
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+| ID Task | Tarea Oficial | Estado / Comando |
 |---|---|---|
-| #17 | [TASK] Extracción, Optimización de Gráficos y Guía Visual del Figma (Sprint 1) | `git checkout -b feature/figma-assets` |
-| #21 | [TASK] Componente Challenges.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/challenges` |
-| #22 | [TASK] Componente Ally.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/ally` |
-| #26 | [TASK] Gestión de Recursos de Marca y Apoyo en Testeo Visual (Sprint 3) | `git checkout -b feature/brand-visual-test` |
+| #17 | Figma Assets - Sprint 1 | `git checkout -b feature/figma-assets` |
+| #21 | Challenges.astro - Sprint 2 | `git checkout -b feature/challenges` |
+| #22 | Ally.astro - Sprint 2 | `git checkout -b feature/ally` |
+| #26 | Brand Visual Test - Sprint 3 | `git checkout -b feature/brand-visual-test` |
 
-#### 👩‍💻 Jessica (Desarrolladora Frontend & QA)
+#### 👩‍💻 Jessica (Desarrolladora Frontend)
 
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
+| ID Task | Tarea Oficial | Estado / Comando |
 |---|---|---|
-| #18 | [TASK] Diseño del Plan de Pruebas Base y Criterios WCAG AA (Sprint 1) | `git checkout -b feature/qa-plan-wcag` |
-| #24 | [TASK] Componente Ecosystem.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/ecosystem` |
-| #25 | [TASK] Componente Partners.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/partners` |
+| #24 | Ecosystem.astro - Sprint 3 | `git checkout -b feature/ecosystem` |
+| #25 | Partners.astro - Sprint 3 | `git checkout -b feature/partners` |
 
-**Nota:** Recuerda ejecutar siempre `git checkout dev` y `git pull origin dev` antes de lanzar el comando de tu rama para asegurarte de que naces desde la base limpia y actualizada.
+**Nota:** Siempre `git checkout dev` + `git pull origin dev` antes de crear tu rama.
 
 ### 4. Flujo de Trabajo Diario
 
@@ -113,7 +109,6 @@ git checkout dev
 git pull origin dev
 
 # 2. Crear tu rama de trabajo
-# (Busca tu comando personalizado en las tablas del Punto 3)
 git checkout -b feature/tu-rama-asignada
 
 # 3. Hacer cambios y guardar
@@ -124,11 +119,11 @@ git commit -m "feat: descripción atómica del componente"
 git push origin feature/tu-rama-asignada
 ```
 
-**Nota:** Al terminar, abre una **Pull Request (PR)** apuntando siempre hacia la rama `dev` para coordinar la revisión conjunta con la Scrum Master.
+Al terminar, abre una **Pull Request (PR)** apuntando hacia `dev`.
 
 ### 5. 🧩 Coordinación de Props y Contrato de Componentes
 
-Para asegurar el trabajo en equipo y que los bloques encajen limpiamente sin pisar el trabajo de otras compañeras, debemos acordar los nombres de las Props antes de empezar a programar. Cada archivo `.astro` debe documentar sus parámetros aceptados en la cabecera:
+Documenta los props esperados en la cabecera de cada archivo `.astro`:
 
 ```astro
 ---
@@ -142,56 +137,28 @@ const { icon, title, description, highlighted = false } = Astro.props;
 ---
 ```
 
-La página `src/pages/index.astro` actuará exclusivamente como el punto de unión y ensamblador modular donde se importan y ordenan las secciones desarrolladas:
-
-```astro
----
-import Layout from '../layouts/Layout.astro';
-import Hero from '../components/Hero.astro';
-import ChallengesSection from '../components/ChallengesSection.astro';
-import FeaturesSection from '../components/FeaturesSection.astro';
-import Footer from '../components/Footer.astro';
----
-
-<Layout>
-  <Hero />
-  <ChallengesSection />
-  <FeaturesSection />
-  <Footer />
-</Layout>
-```
-
-Cada desarrolladora toca únicamente su archivo asignado y el index actúa simplemente como ensamblador para evitar conflictos de código.
+**Punto de ensamblaje único:** `src/pages/index.astro` (importa y ordena componentes, nada más).
 
 ### 6. Líneas Rojas del Desarrollo Visual
 
 #### 🎨 CSS Puro Obligatorio
 
-Queda **completamente prohibido** el uso de utilidades como Tailwind, Bootstrap o Sass.
+❌ **Prohibido:** Tailwind, Bootstrap, Sass  
+✅ **Obligatorio:** CSS nativo + variables en `:root` + estilos modulares
 
-- Todo el diseño se estructurará con archivos `.css` nativos
-- Usar variables globales en `:root`
-- Mantener estilos modulares y reutilizables
-
-#### 🔤 Tokens de Tipografía Oficiales (Google Fonts)
-
-Se integran de manera estricta las tres familias tipográficas del proyecto en el `:root` global:
+#### 🔤 Tokens de Tipografía
 
 ```css
 :root {
-  /* Fuentes oficiales de Red3Conecta */
   --font-primary: 'Montserrat', sans-serif;
   --font-secondary: 'Raleway', sans-serif;
   --font-display: 'Google Sans Flex', sans-serif;
 }
 ```
 
-#### ♻️ Elementos Reciclables Obligatorios (Botones Globales)
-
-Para evitar código duplicado o un diseño inconsistente, cualquier sección que incluya botones debe consumir obligatoriamente estas clases globales inyectadas en `global.css`:
+#### ♻️ Botones Globales (Clases Reciclables)
 
 ```css
-/* Base común de botones reciclables */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -203,10 +170,8 @@ Para evitar código duplicado o un diseño inconsistente, cualquier sección que
   border: none;
   cursor: pointer;
   transition: background-color 0.2s ease, transform 0.1s ease;
-  text-decoration: none;
 }
 
-/* Botón Principal (Color Marrón Sólido) */
 .btn-primary {
   background-color: var(--color-brand-marron);
   color: var(--color-bg-crema);
@@ -215,7 +180,6 @@ Para evitar código duplicado o un diseño inconsistente, cualquier sección que
   background-color: var(--color-brand-marron-hover);
 }
 
-/* Botón Secundario (Outline / Contorno) */
 .btn-secondary {
   background-color: transparent;
   color: var(--color-brand-marron);
@@ -226,15 +190,12 @@ Para evitar código duplicado o un diseño inconsistente, cualquier sección que
   color: var(--color-bg-crema);
 }
 
-/* Control táctil/clic */
 .btn:active {
   transform: scale(0.98);
 }
 ```
 
-#### 🔗 Control de Enlaces
-
-Obligatorio declarar los estados `:visited` y `:active` en los enlaces:
+#### 🔗 Estados de Enlaces
 
 ```css
 a {
@@ -248,9 +209,7 @@ a:active {
 }
 ```
 
-#### 📐 Opacidad de Capas
-
-Componentes fijos (`sticky` o `fixed`) deben llevar un fondo sólido de respaldo:
+#### 📐 Componentes Fijos
 
 ```css
 .navbar {
@@ -262,59 +221,41 @@ Componentes fijos (`sticky` o `fixed`) deben llevar un fondo sólido de respaldo
 }
 ```
 
-#### 🌐 Estrategia i18n (Idiomas)
+#### 🌐 i18n (Catalán Exclusivo)
 
-Siguiendo las instrucciones oficiales de gobernanza, la landing page se implementará bajo una estrategia **unilingüe exclusiva en Catalán**.
-
-- **Archivo base:** `src/i18n/ca.json` (Contiene el 100% de los textos unificados)
-- **Línea Roja:** Queda **estrictamente prohibido** escribir texto plano (hardcoded) directamente en los componentes de Astro
-- Todas las cadenas de texto se deben consumir llamando a las claves del archivo de traducción en catalán
+- **Archivo base:** `src/i18n/ca.json` (100% de textos)
+- **Línea Roja:** ❌ Texto hardcoded en componentes
+- ✅ Consumir siempre desde `ca.json`
 
 ---
 
 ## 📋 Tablero de Tareas y Sprints
 
-Este espacio detalla la descomposición de los 8 componentes clave de la Landing Page de Red3Conecta (ConnectaDona) y su distribución temporal en 3 Sprints de desarrollo ágil.
-
 ### 🗺️ Ciclo de Vida del Proyecto
-[Reserva / Backlog] ──> [Listo] ──> [En Curso] ──> [En Revisión] ──> [Hecho (Merged)]
+[Backlog] → [Listo] → [En Curso] → [En Revisión] → [Hecho (Merged)]
 
-### 🚀 Desglose de Componentes y Responsabilidades
+### 🚀 Componentes y Estado
 
-| Componente Astro | Sprint | Asignado a | Criterios de Aceptación (DoD) | Estado |
+| Componente | Sprint | Asignado a | DoD | Estado |
 |---|---|---|---|---|
-| **Layout.astro + Base CSS** | Sprint 1 | @AnaBHernandez | Esqueleto semántico HTML5, configuración de variables root (colores crema y marrón) e inicialización del sistema i18n en catalán. | 🟢 HECHO |
-| **Navbar.astro** | Sprint 1 | @AnaBHernandez | Menú responsivo fijo (móvil/escritorio), estados `:visited` y `:active` blindados, opacidad de fondo e integración dinámica con los copys de `ca.json`. | 🟢 HECHO |
-| **Footer.astro** | Sprint 1 | Cintia (@Zebdon) | Estructura de pie de página modular con créditos institucionales (Factoría F5, Fundació Formació i Treball), enlaces e integración de copys desde el json. | ⚪ POR HACER |
-| **Hero.astro** | Sprint 2 | @AnaBHernandez | Sección de impacto principal con imágenes optimizadas, Media Queries y los dos botones interactivos con sus copys: "Participa ara" y "Saber-ne més". | ⚪ POR HACER |
-| **About.astro** | Sprint 2 | Cintia (@Zebdon) | Sección explicativa "Per què ConnectaDona" estructurada con un grid limpio, espaciados simétricos, uso de la etiqueta `<blockquote>` y CSS puro. | ⚪ POR HACER |
-| **Challenges.astro** | Sprint 2 | @Paula | Bloque visual de las tarjetas de los desafíos del tercer sector. Enfoque UX centrado en lectura cómoda, bordes y sombras con CSS Puro. | ⚪ POR HACER |
-| **Ally.astro** | Sprint 2 | @Paula | Sección informativa "ConnectaDona la teva aliada digital", integración de iconos/gráficos descriptivos y transiciones de interacción nativas en CSS. | ⚪ POR HACER |
-| **Ecosystem.astro** | Sprint 3 | @Jessica | Contenedor de la red modular de innovación social con la llamada a la acción. Aplicación de estados `:hover` interactivos en botones "Sol·licitar Demo" y "Sumar-se". | ⚪ POR HACER |
-| **Partners.astro** | Sprint 3 | @Jessica | Bloque de logotipos colaboradores ("Impulsat per al Tercer Sector") organizado en una rejilla flexible (flex-wrap o Grid) responsiva sin deformación. | ⚪ POR HACER |
-
-**Jessica (@jessica)** audita:
-- ✅ Etiquetas ARIA + atributos `alt` en imágenes
-- ✅ Contraste WCAG AA (mínimo 4.5:1)
-- ✅ HTML semántico
-- ✅ Código limpio sin comentarios innecesarios
-
-**Bloquea merge si:**
-- Hay texto hardcoded (debe estar en `ca.json`)
-- Falta accesibilidad
-- Usa Tailwind/Bootstrap (prohibido)
-
----
+| **Layout.astro + Base CSS** | 1 | Ana Belén | HTML5 semántico, root vars (crema/marrón), i18n catalán | 🟢 HECHO |
+| **Navbar.astro** | 1 | Ana Belén | Sticky responsivo, `:visited`/`:active`, dinámica i18n | 🟢 HECHO |
+| **Footer.astro** | 1 | Cintia | Modular, créditos oficiales, copys desde json | ⚪ POR HACER |
+| **Hero.astro** | 2 | Ana Belén | Imágenes optimizadas, Media Queries, 2 botones i18n | ⚪ POR HACER |
+| **About.astro** | 2 | Cintia | Grid limpio, `<blockquote>`, CSS puro | ⚪ POR HACER |
+| **Challenges.astro** | 2 | Paula | Tarjetas desafíos, bordes y sombras CSS puro | ⚪ POR HACER |
+| **Ally.astro** | 2 | Paula | Iconos/gráficos, transiciones CSS nativas | ⚪ POR HACER |
+| **Ecosystem.astro** | 3 | Jessica | Red innovación, botones `:hover` interactivos | ⚪ POR HACER |
+| **Partners.astro** | 3 | Jessica | Logotipos colaboradores, grid flexible responsiva | ⚪ POR HACER |
 
 ### Cierre del Proyecto (Sprint 3)
 
-Ana Belén coordina:
-
-| Tarea | Quién |
-|---|---|
-| Resolver bugs globales | Ana Belén |
-| Gestionar PRs dev → main | Ana Belén |
-| Despliegue a producción | Ana Belén + CI/CD automático |
+| Tarea | Quién | Detalles |
+|---|---|---|
+| **Resolver bugs globales** | Ana Belén | Auditoría técnica: código limpio, WCAG AA, sin frameworks |
+| **Gestionar PRs dev → main** | Ana Belén | Pull Request oficial de cierre |
+| **Despliegue a producción** | Ana Belén | CI/CD automático + validación Yellow Lab Tools |
+| **Auditoría de rendimiento** | Ana Belén | Yellow Lab Tools (ver sección abajo) |
 
 ---
 
@@ -324,46 +265,120 @@ Ana Belén coordina:
 
 | Actividad | Responsable | Dónde |
 |---|---|---|
-| **Redactar criterios de validación** | Ana Belén + Paula | Documento compartido |
-| **Auditar visualmente componentes** | Ana Belén + Paula | `localhost:4321` (Inspector) |
-| **Validar contra Figma** | Ana Belén + Paula | Lado a lado |
+| Redactar criterios de validación | Ana Belén + Paula | Documento compartido |
+| Auditar visualmente componentes | Ana Belén + Paula | `localhost:4321` + Inspector |
+| Validar contra Figma | Ana Belén + Paula | Lado a lado |
 
----
-
-### 📋 Checklist de Validación por Componente
-
-Copiar y completar para cada componente:
+### 📋 Checklist de Validación (por componente)
 
 ```markdown
 ## ✅ Validación: [NOMBRE COMPONENTE]
 
 ### 1️⃣ Responsive (Escritorio + Móvil)
-
-- [ ] **Escritorio (100%)**: Menús alineados, contenedores respetan max-width
-- [ ] **Móvil (≤375px)**: Bloques colapsan, hamburguesa visible, texto legible
+- [ ] Escritorio (100%): Menús alineados, contenedores respetan max-width
+- [ ] Móvil (≤375px): Bloques colapsan, hamburguesa visible, texto legible
 
 ### 2️⃣ Accesibilidad (WCAG AA)
-
 - [ ] ARIA: `aria-label`, `aria-expanded`, `aria-hidden` donde corresponde
-- [ ] Imágenes: Todo tiene atributo `alt` descriptivo
-- [ ] Contraste: Mínimo 4.5:1 (texto normal) / 3:1 (texto grande)
-- [ ] Navegación: Tab funciona, `:focus` visible en todos lados
+- [ ] Imágenes: Todo tiene `alt` descriptivo
+- [ ] Contraste: Mínimo 4.5:1 (texto) / 3:1 (texto grande)
+- [ ] Navegación: Tab funciona, `:focus` visible
 - [ ] Estados: `:hover`, `:focus`, `:visited`, `:active` implementados
 
 ### 3️⃣ Contenidos e i18n
-
 - [ ] 100% de textos desde `src/i18n/ca.json`
 - [ ] **Cero hardcoded** en archivos `.astro`
-- [ ] Textos se renderizan correctamente en UI
+- [ ] Textos renderizan correctamente en UI
 
 ### 4️⃣ Código
-
 - [ ] CSS Puro (no Tailwind/Bootstrap/Sass)
 - [ ] Variables globales desde `:root`
-- [ ] Botones usan clases `.btn`, `.btn-primary`, `.btn-secondary`
+- [ ] Botones usan `.btn`, `.btn-primary`, `.btn-secondary`
 - [ ] Sin comentarios metodológicos
 
 ### Resultado: ✅ APROBADO / ❌ BLOQUEADO POR...
+```
+
+---
+
+## 🚀 Auditoría de Rendimiento: Yellow Lab Tools
+
+### ¿Qué es?
+
+**Yellow Lab Tools** es un analizador web **gratuito** y **open-source** que audita tu página en rendimiento y calidad frontend de forma muy específica.
+
+**Enlace:** https://yellowlab.tools/
+
+### Cómo Usarlo (3 Pasos)
+
+#### Paso 1️⃣ — Desplegar la Página
+
+Asegúrate de que Red3Conecta está publicada en producción:
+- URL lista y accesible públicamente
+- Ej: `https://red3conecta.com` o similar
+
+#### Paso 2️⃣ — Ir a Yellow Lab Tools
+
+1. Accede a https://yellowlab.tools/
+2. Pega el enlace completo de la página en el campo de entrada
+3. Haz clic en **"Audit"**
+
+#### Paso 3️⃣ — Revisar el Informe
+
+Yellow Lab Tools te proporciona un **score global** y auditorías específicas:
+
+| Métrica | Qué Audita | Objetivo |
+|---|---|---|
+| **Page Size** | Tamaño total del DOM y CSS nativo | Minimizar bloat |
+| **Requests** | Número de peticiones HTTP | Reducir al mínimo |
+| **JavaScript** | Peso y ejecución JS | CSS puro = menos JS |
+| **CSS** | Complejidad y cobertura CSS | Código limpio y modular |
+| **Speed** | Tiempo de carga | <3s ideal |
+| **Best Practices** | Estándares Web | Código semántico |
+
+### Checklist Final (Sprint 3)
+
+Antes de hacer merge a `main`:
+
+- [ ] ✅ Página desplegada en producción
+- [ ] ✅ URL funciona correctamente
+- [ ] ✅ Pegado enlace en Yellow Lab Tools
+- [ ] ✅ **Score global ≥ 90/100**
+- [ ] ✅ **Tamaño CSS < 50KB**
+- [ ] ✅ **Peticiones HTTP < 20**
+- [ ] ✅ **Tiempo de carga < 3s**
+- [ ] ✅ **Cero warnings de accesibilidad**
+- [ ] ✅ Documento de auditoría guardado en `/docs/YELLOW_LAB_AUDIT.md`
+
+### Documento de Auditoría
+
+Guardar siempre los resultados:
+
+```markdown
+# 📊 Auditoría Yellow Lab Tools — Sprint 3
+
+**Fecha:** 04/06/2026  
+**URL Auditada:** https://[tu-dominio].com  
+**Responsable:** Ana Belén  
+
+## Resultados
+
+| Métrica | Score | Objetivo | ✅/❌ |
+|---|---|---|---|
+| Global | 94/100 | ≥90 | ✅ |
+| Page Size | 45KB | <50KB | ✅ |
+| Requests | 15 | <20 | ✅ |
+| Speed | 2.8s | <3s | ✅ |
+| Best Practices | 95/100 | ≥90 | ✅ |
+
+## Observaciones
+
+- [Notas sobre optimizaciones realizadas]
+- [Posibles mejoras futuras]
+
+## Firmado
+
+Ana Belén (Scrum Master) — 04/06/2026
 ```
 
 ---
@@ -372,34 +387,19 @@ Copiar y completar para cada componente:
 
 ### Tres Capas de Documentación
 
-#### 1️⃣ spec.md — Plano Técnico (Corta vida)
+#### 1️⃣ spec.md — Plano Técnico (Corta Vida)
 
 | Aspecto | Detalles |
 |---|---|
 | **Qué es** | Contrato técnico temporal (máx. 10 líneas) |
-| **Vive en** | Rama `dev` local, durante desarrollo |
-| **Duración** | Efímera — se elimina al terminar tarea |
-| **Propósito** | Guiar paso actual, no guardar histórico |
-
-**Ejemplo:**
-```markdown
-# spec.md - Navbar Sprint 1
-
-- Menú responsivo fijo (sticky)
-- Estados :visited, :active con Design Tokens
-- i18n desde ca.json
-- Mobile: hamburguesa visible ≤768px
-```
+| **Vive en** | Rama `dev` local |
+| **Duración** | Efímera — se elimina al terminar |
+| **Propósito** | Guiar paso actual |
 
 #### 2️⃣ Git Log — Histórico Técnico (Automático)
 
-| Aspecto | Detalles |
-|---|---|
-| **Qué es** | Registro automático de commits |
-| **Responsabilidad** | Git lo genera, nosotras escribimos commits semánticos |
-| **Regla** | Mensajes claros en terminal, no en código |
+Mensajes semánticos en terminal:
 
-**Estándar Conventional Commits:**
 ```bash
 feat: afegit component navbar responsiu
 fix: corregit contraste WCAG enlace footer
@@ -409,14 +409,8 @@ chore: setup astro i npm dependencies
 
 #### 3️⃣ PRODUCT_LOG.md — Bitácora Comercial (Acumulativa)
 
-| Aspecto | Detalles |
-|---|---|
-| **Qué es** | Diario de hitos para stakeholders |
-| **Vive en** | Raíz del proyecto |
-| **Actualización** | Obligatoria al terminar cada funcionalidad |
-| **Lectura** | Paula + Stakeholders (no técnicos) |
+Raíz del proyecto, actualizar obligatoriamente al terminar cada funcionalidad:
 
-**Estructura:**
 ```markdown
 ## Sprint 1 - Completado (Jun 01-07)
 
@@ -429,23 +423,29 @@ chore: setup astro i npm dependencies
 - Responsivo fijo (sticky)
 - WCAG AA validado
 
-⏳ **Footer** (En revisión)
+⏳ **Footer** (Por hacer)
 - [Descripción de progreso]
 ```
 
 ---
 
-## ⚠️ Líneas Rojas
+## ⚠️ Líneas Rojas Finales
 
 ### Prohibido en Código Visual
 
 ❌ Comentarios metodológicos  
-❌ Explicaciones de flujos de trabajo  
+❌ Explicaciones de flujos  
 ❌ Textos de gestión interna  
 ❌ Hardcoded strings (todo en `ca.json`)  
 ❌ Tailwind / Bootstrap / Sass  
 
-**Solo:** Código limpio + textos desde `src/i18n/ca.json`
+### Obligatorio
+
+✅ Código limpio  
+✅ Textos desde `src/i18n/ca.json`  
+✅ CSS puro nativo  
+✅ Variables globales  
+✅ WCAG AA cumplido  
 
 ---
 
