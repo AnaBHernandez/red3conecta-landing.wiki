@@ -117,6 +117,36 @@ Queda **completamente prohibido** el uso de utilidades como Tailwind, Bootstrap 
 - Usar variables globales en `:root`
 - Mantener estilos modulares y reutilizables
 
+### 🔗 Control de Enlaces
+
+Obligatorio declarar los estados `:visited` y `:active` en los enlaces de componentes para anular los colores por defecto del navegador.
+
+```css
+a {
+  color: var(--color-primary);
+}
+a:visited {
+  color: var(--color-visited);
+}
+a:active {
+  color: var(--color-active);
+}
+```
+
+### 📐 Opacidad de Capas
+
+Componentes fijos (`sticky` o `fixed`) deben llevar un fondo sólido de respaldo para evitar solapamientos al hacer scroll.
+
+```css
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: var(--color-background);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+```
+
 ### 🌐 Estrategia i18n (Idiomas)
 
 Siguiendo las instrucciones oficiales de gobernanza y las directrices del cliente (Jesús Rivera), la landing page se implementará bajo una estrategia **unilingüe exclusiva en Catalán**.
