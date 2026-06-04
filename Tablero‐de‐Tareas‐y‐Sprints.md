@@ -180,3 +180,123 @@ Siguiendo las instrucciones oficiales de gobernanza y las directrices del client
 Este espacio detalla la descomposición de los 8 componentes clave de la Landing Page de Red3Conecta (ConnectaDona) y su distribución temporal en 3 Sprints de desarrollo ágil.
 
 ### 🗺️ Ciclo de Vida del Proyecto
+[Reserva / Backlog] ──> [Listo] ──> [En Curso] ──> [En Revisión] ──> [Hecho (Merged)]
+
+### 🚀 Desglose de Componentes y Responsabilidades
+
+| Componente Astro | Sprint | Asignado a | Criterios de Aceptación (DoD) | Estado |
+|---|---|---|---|---|
+| **Layout.astro + Base CSS** | Sprint 1 | @AnaBHernandez | Esqueleto semántico HTML5, configuración de variables root (colores crema y marrón) e inicialización del sistema i18n en catalán. | 🟢 HECHO |
+| **Navbar.astro** | Sprint 1 | @AnaBHernandez | Menú responsivo fijo (móvil/escritorio), estados `:visited` y `:active` blindados, opacidad de fondo e integración dinámica con los copys de `ca.json`. | 🟢 HECHO |
+| **Footer.astro** | Sprint 1 | Cintia (@Zebdon) | Estructura de pie de página modular con créditos institucionales (Factoría F5, Fundació Formació i Treball), enlaces e integración de copys desde el json. | ⚪ POR HACER |
+| **Hero.astro** | Sprint 2 | @AnaBHernandez | Sección de impacto principal con imágenes optimizadas, Media Queries y los dos botones interactivos con sus copys: "Participa ara" y "Saber-ne més". | ⚪ LISTO |
+| **About.astro** | Sprint 2 | Cintia (@Zebdon) | Sección explicativa "Per què ConnectaDona" estructurada con un grid limpio, espaciados simétricos, uso de la etiqueta `<blockquote>` y CSS puro. | ⚪ LISTO |
+| **Challenges.astro** | Sprint 2 | @Paula | Bloque visual de las tarjetas de los desafíos del tercer sector. Enfoque UX centrado en lectura cómoda, bordes y sombras con CSS Puro. | ⚪ LISTO |
+| **Ally.astro** | Sprint 2 | @Paula | Sección informativa "ConnectaDona la teva aliada digital", integración de iconos/gráficos descriptivos y transiciones de interacción nativas en CSS. | ⚪ LISTO |
+| **Ecosystem.astro** | Sprint 3 | @Jessica | Contenedor de la red modular de innovación social con la llamada a la acción. Aplicación de estados `:hover` interactivos en botones "Sol·licitar Demo" y "Sumar-se". | ⚪ LISTO |
+| **Partners.astro** | Sprint 3 | @Jessica | Bloque de logotipos colaboradores ("Impulsat per al Tercer Sector") organizado en una rejilla flexible (flex-wrap o Grid) responsiva sin deformación. | ⚪ LISTO |
+
+### 🧪 Control de Calidad, Flujo de Revisión y Despliegue (QA Global)
+
+#### Gobernanza de Componentes
+
+Cada desarrolladora es dueña absoluta del ciclo de su bloque, asumiendo su maquetación, sus estilos encapsulados en CSS Puro y la integración exclusiva de los copys oficiales en catalán extraídos del diccionario unilingüe (`ca.json`).
+
+#### Rol de Revisora (QA)
+
+Al finalizar un componente, se moverá a la columna **En revisión**. **@Jessica** auditará de manera estricta el cumplimiento de:
+- Accesibilidad (WCAG AA)
+- Responsive design
+- Integración i18n
+
+Antes de autorizar el paso definitivo a la columna **Hecho**.
+
+#### Cierre del Proyecto
+
+Durante el Sprint 3, **@AnaBHernandez** coordinará:
+- Resolución de bugs
+- Gestión de Pull Requests de `dev` a `main`
+- Ejecución del despliegue automático en producción
+
+### 🧪 Guía Metodológica de QA para Perfiles sin Terminal (Sprint 1)
+
+Para garantizar la inclusión técnica en el equipo, los roles de control de calidad que no tengan experiencia previa con Git o terminal ejecutan sus tareas bajo un modelo de auditoría funcional y guiada en texto plano.
+
+#### 1. Modelo de Execution de Tareas de Pruebas
+
+**Documentación:** El/la responsable redacta los criterios de aceptación en un formato de texto plano estructurado (Markdown o documento compartido externo) sin necesidad de interactuar de forma directa con la consola de comandos de Ubuntu.
+
+**Validación del Código (Red Teaming Funcional):** Las revisiones de código de las Pull Requests se realizan mediante sesiones de pantalla compartida asíncronas o síncronas con la Scrum Master, verificando visualmente los cambios directamente sobre el inspector del navegador en el entorno local (`localhost`).
+
+#### 2. Plantilla Estándar del Plan de Pruebas 
+# 📋 Plan de Pruebas de Accesibilidad y Calidad
+
+**Sprint:** 1  
+**Responsable:** Ana Belén (Scrum Master)  
+**Objetivo:** Validar accesibilidad WCAG AA, responsive design e integración i18n en todos los componentes
+
+---
+
+## ✅ Bloque 1: Pruebas Visuales y Responsive
+
+### Prueba 1.1 - Escritorio (100%)
+- [ ] Maximizar ventana al 100%
+- [ ] Verificar alineación horizontal de menús
+- [ ] Comprobar que los contenedores respeten anchuras máximas
+- [ ] Validar espaciados y márgenes
+
+### Prueba 1.2 - Móvil (Responsive)
+- [ ] Contraer ancho de pantalla (≤375px)
+- [ ] Comprobar que bloques horizontales se oculten
+- [ ] Verificar que se active menú alternativo (hamburguesa)
+- [ ] Validar legibilidad de textos en móvil
+
+---
+
+## ♿ Bloque 2: Accesibilidad (WCAG AA)
+
+### Prueba 2.1 - Estructura Semántica y Atributos
+- [ ] Etiquetas ARIA: `aria-label`, `aria-expanded`, `aria-hidden`
+- [ ] Imágenes con atributo `alt` descriptivo
+- [ ] Iconos decorativos con `aria-hidden="true"`
+- [ ] Estructura HTML semántica: `<nav>`, `<main>`, `<footer>`
+- [ ] Encabezados en orden jerárquico (`<h1>`, `<h2>`, `<h3>`)
+
+### Prueba 2.2 - Interactividad y Contraste
+- [ ] Estados pseudo-clases implementados: `:hover`, `:focus`, `:visited`, `:active`
+- [ ] Diseño Tokens de color oficial utilizado
+- [ ] Relación de contraste mínima 4.5:1 (texto normal)
+- [ ] Relación de contraste mínima 3:1 (elementos grandes)
+- [ ] Indicador de focus visible en todos los elementos interactivos
+
+---
+
+## 🌐 Bloque 3: Control de Contenidos e i18n
+
+### Prueba 3.1 - Integración i18n (Catalán)
+- [ ] 100% de textos consumidos desde `src/i18n/ca.json`
+- [ ] **Cero texto hardcoded** en componentes `.astro`
+- [ ] Validar que todas las claves de traducción existan en ca.json
+- [ ] Comprobar que los textos se rendericen correctamente en la UI
+
+---
+
+## 📝 Checklist por Componente
+
+Copia esta tabla y completa un plan por cada componente:
+
+| Componente | Escritorio | Móvil | WCAG AA | i18n | Estado |
+|---|---|---|---|---|---|
+| Navbar.astro | ✅ | ✅ | ✅ | ✅ | 🟢 HECHO |
+| Layout.astro | ✅ | ✅ | ✅ | ✅ | 🟢 HECHO |
+| Footer.astro | ⏳ | ⏳ | ⏳ | ⏳ | 🟡 EN REVISIÓN |
+| Hero.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ PENDIENTE |
+| About.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ PENDIENTE |
+| Challenges.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ PENDIENTE |
+| Ally.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ PENDIENTE |
+| Ecosystem.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ PENDIENTE |
+| Partners.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ PENDIENTE |
+
+---
+
+**Última actualización:** Junio 2026
