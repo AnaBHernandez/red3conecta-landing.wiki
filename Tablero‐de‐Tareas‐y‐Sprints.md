@@ -189,12 +189,12 @@ Este espacio detalla la descomposición de los 8 componentes clave de la Landing
 | **Layout.astro + Base CSS** | Sprint 1 | @AnaBHernandez | Esqueleto semántico HTML5, configuración de variables root (colores crema y marrón) e inicialización del sistema i18n en catalán. | 🟢 HECHO |
 | **Navbar.astro** | Sprint 1 | @AnaBHernandez | Menú responsivo fijo (móvil/escritorio), estados `:visited` y `:active` blindados, opacidad de fondo e integración dinámica con los copys de `ca.json`. | 🟢 HECHO |
 | **Footer.astro** | Sprint 1 | Cintia (@Zebdon) | Estructura de pie de página modular con créditos institucionales (Factoría F5, Fundació Formació i Treball), enlaces e integración de copys desde el json. | ⚪ POR HACER |
-| **Hero.astro** | Sprint 2 | @AnaBHernandez | Sección de impacto principal con imágenes optimizadas, Media Queries y los dos botones interactivos con sus copys: "Participa ara" y "Saber-ne més". | ⚪ LISTO |
-| **About.astro** | Sprint 2 | Cintia (@Zebdon) | Sección explicativa "Per què ConnectaDona" estructurada con un grid limpio, espaciados simétricos, uso de la etiqueta `<blockquote>` y CSS puro. | ⚪ LISTO |
-| **Challenges.astro** | Sprint 2 | @Paula | Bloque visual de las tarjetas de los desafíos del tercer sector. Enfoque UX centrado en lectura cómoda, bordes y sombras con CSS Puro. | ⚪ LISTO |
-| **Ally.astro** | Sprint 2 | @Paula | Sección informativa "ConnectaDona la teva aliada digital", integración de iconos/gráficos descriptivos y transiciones de interacción nativas en CSS. | ⚪ LISTO |
-| **Ecosystem.astro** | Sprint 3 | @Jessica | Contenedor de la red modular de innovación social con la llamada a la acción. Aplicación de estados `:hover` interactivos en botones "Sol·licitar Demo" y "Sumar-se". | ⚪ LISTO |
-| **Partners.astro** | Sprint 3 | @Jessica | Bloque de logotipos colaboradores ("Impulsat per al Tercer Sector") organizado en una rejilla flexible (flex-wrap o Grid) responsiva sin deformación. | ⚪ LISTO |
+| **Hero.astro** | Sprint 2 | @AnaBHernandez | Sección de impacto principal con imágenes optimizadas, Media Queries y los dos botones interactivos con sus copys: "Participa ara" y "Saber-ne més". | ⚪ POR HACER |
+| **About.astro** | Sprint 2 | Cintia (@Zebdon) | Sección explicativa "Per què ConnectaDona" estructurada con un grid limpio, espaciados simétricos, uso de la etiqueta `<blockquote>` y CSS puro. | ⚪ POR HACER |
+| **Challenges.astro** | Sprint 2 | @Paula | Bloque visual de las tarjetas de los desafíos del tercer sector. Enfoque UX centrado en lectura cómoda, bordes y sombras con CSS Puro. | ⚪ POR HACER |
+| **Ally.astro** | Sprint 2 | @Paula | Sección informativa "ConnectaDona la teva aliada digital", integración de iconos/gráficos descriptivos y transiciones de interacción nativas en CSS. | ⚪ POR HACER |
+| **Ecosystem.astro** | Sprint 3 | @Jessica | Contenedor de la red modular de innovación social con la llamada a la acción. Aplicación de estados `:hover` interactivos en botones "Sol·licitar Demo" y "Sumar-se". | ⚪ POR HACER |
+| **Partners.astro** | Sprint 3 | @Jessica | Bloque de logotipos colaboradores ("Impulsat per al Tercer Sector") organizado en una rejilla flexible (flex-wrap o Grid) responsiva sin deformación. | ⚪ POR HACER |
 
 ### 🧪 Control de Calidad, Flujo de Revisión y Despliegue (QA Global)
 
