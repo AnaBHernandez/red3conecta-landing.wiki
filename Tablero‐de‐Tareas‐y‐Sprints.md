@@ -32,23 +32,7 @@ Bienvenidas al entorno de desarrollo de **Red3Conecta**. Para mantener el reposi
 
 ### 1. Configuración del Repositorio Local
 
-#### En Ubuntu 24.04 LTS
-
-```bash
-# 1. Clonar el repositorio
-git clone https://github.com/AnaBHernandez/red3conecta-landing.git
-cd red3conecta-landing
-
-# 2. Sincronizar e ir a la rama de integración
-git fetch origin
-git checkout dev
-
-# 3. Instalar dependencias
-npm install
-```
-
-#### En Windows (Git Bash o CMD)
-
+#### PRIMERA VEZ (todas):
 ```bash
 git clone https://github.com/AnaBHernandez/red3conecta-landing.git
 cd red3conecta-landing
@@ -56,6 +40,22 @@ git checkout landing-page
 npm install
 ```
 
+#### FLUJO DE TRABAJO (Cintia, Paula, Jessica):
+1. Trabajar tu componente
+2. `npm run build` + `npm run dev` (verificar localmente)
+3. `git push origin landing-page`
+4. **Fin.** No haces más pull.
+
+#### FLUJO FINAL (Ana Belén - Scrum Master):
+```bash
+git pull origin landing-page
+npm run build
+npm run dev
+# Verificación completa...
+git checkout dev
+git merge landing-page
+git push origin dev
+```
 ### 2. Política de Ramas (Git Flow Simplificado)
 
 | Rama | Descripción |
