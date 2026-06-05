@@ -10,6 +10,9 @@ Aquí encontrarás toda la información necesaria para configurar tu entorno, se
 
 - **[Guía de Ramas y Entorno de Trabajo](#guía-de-ramas-y-entorno-de-trabajo)** — Configuración del repositorio local, política de rama compartida `landing-page` y estándares visuales.
 - **[Tablero de Tareas y Sprints](#tablero-de-tareas-y-sprints)** — Desglose de los 8 componentes, asignaciones y criterios de aceptación (DoD).
+- **[QA Funcional en Entorno Local](#qa-funcional-en-entorno-local)** — Validación visual, accesibilidad y contenidos.
+- **[Auditoría de Rendimiento (Yellow Lab Tools)](#-auditoría-de-rendimiento-yellow-lab-tools)** — Auditoría final antes de producción.
+- **[Política de Trazabilidad](#-política-de-trazabilidad)** — Documentación en 3 capas.
 
 ---
 
@@ -137,6 +140,55 @@ Queda **completamente prohibido** el uso de Tailwind, Bootstrap o Sass.
 - Usar variables globales en `:root`
 - Mantener estilos modulares y reutilizables
 
+#### 🔤 Tokens de Tipografía
+
+```css
+:root {
+  --font-primary: 'Montserrat', sans-serif;
+  --font-secondary: 'Raleway', sans-serif;
+  --font-display: 'Google Sans Flex', sans-serif;
+}
+```
+
+#### ♻️ Botones Globales
+
+```css
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary {
+  background-color: var(--color-brand-marron);
+  color: var(--color-bg-crema);
+}
+.btn-primary:hover {
+  background-color: var(--color-brand-marron-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-brand-marron);
+  border: 2px solid var(--color-brand-marron);
+}
+.btn-secondary:hover {
+  background-color: var(--color-brand-marron);
+  color: var(--color-bg-crema);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+```
+
 #### 🔗 Control de Enlaces
 
 Obligatorio declarar `:visited` y `:active`:
@@ -197,18 +249,28 @@ Componentes con `sticky` o `fixed` deben llevar fondo sólido:
 
 ---
 
-## ✅ Plan de Pruebas de Accesibilidad y Calidad (WCAG AA)
+## 🧪 QA Funcional en Entorno Local
+
+### Modelo de Ejecución
+
+| Actividad | Responsable | Dónde |
+|---|---|---|
+| Redactar criterios de validación | Ana Belén + Paula | Documento compartido |
+| Auditar visualmente componentes | Ana Belén + Paula | `localhost:3000` + Inspector |
+| Validar contra Figma | Ana Belén + Paula | Lado a lado |
+
+### 📋 Plan de Pruebas de Accesibilidad y Calidad (WCAG AA)
 
 **Sprint:** 1  
 **Responsable:** Ana Belén (Scrum Master)  
 **Objetivo:** Validar accesibilidad, responsive design e integración i18n
 
-### Bloque 1: Pruebas Visuales y Responsive
+#### Bloque 1: Pruebas Visuales y Responsive
 
 - [ ] **Escritorio (100%):** Menús alineados, contenedores respetan max-width, espaciados correctos
 - [ ] **Móvil (≤375px):** Bloques colapsan, hamburguesa visible, texto legible
 
-### Bloque 2: Accesibilidad (WCAG AA)
+#### Bloque 2: Accesibilidad (WCAG AA)
 
 - [ ] Etiquetas ARIA: `aria-label`, `aria-expanded`, `aria-hidden`
 - [ ] Imágenes con `alt` descriptivo
@@ -218,14 +280,14 @@ Componentes con `sticky` o `fixed` deben llevar fondo sólido:
 - [ ] Contraste mínimo 4.5:1 (texto normal) / 3:1 (elementos grandes)
 - [ ] Indicador de focus visible en elementos interactivos
 
-### Bloque 3: Contenidos e i18n
+#### Bloque 3: Contenidos e i18n
 
 - [ ] 100% de textos desde `src/i18n/ca.json`
 - [ ] **Cero hardcoded** en componentes `.astro`
 - [ ] Todas las claves existen en `ca.json`
 - [ ] Textos renderizan correctamente
 
-### Checklist por Componente
+#### Checklist por Componente
 
 | Componente | Escritorio | Móvil | WCAG AA | i18n | Estado |
 |---|---|---|---|---|---|
@@ -238,6 +300,145 @@ Componentes con `sticky` o `fixed` deben llevar fondo sólido:
 | Ally.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ POR HACER |
 | Ecosystem.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ POR HACER |
 | Partners.astro | ⬜ | ⬜ | ⬜ | ⬜ | ⚪ POR HACER |
+
+---
+
+## 🚀 Auditoría de Rendimiento: Yellow Lab Tools
+
+### ¿Qué es?
+
+**Yellow Lab Tools** es un analizador web **gratuito** y **open-source** que audita tu página en rendimiento y calidad frontend.
+
+**Enlace:** https://yellowlab.tools/
+
+### Cómo Usarlo (3 Pasos)
+
+#### Paso 1️⃣ — Desplegar la Página
+
+Asegúrate de que Red3Conecta está publicada en producción con URL accesible públicamente.
+
+#### Paso 2️⃣ — Ir a Yellow Lab Tools
+
+1. Accede a https://yellowlab.tools/
+2. Pega el enlace completo de la página
+3. Haz clic en **"Audit"**
+
+#### Paso 3️⃣ — Revisar el Informe
+
+| Métrica | Qué Audita | Objetivo |
+|---|---|---|
+| **Page Size** | Tamaño total del DOM y CSS nativo | Minimizar bloat |
+| **Requests** | Número de peticiones HTTP | Reducir al mínimo |
+| **JavaScript** | Peso y ejecución JS | CSS puro = menos JS |
+| **CSS** | Complejidad y cobertura CSS | Código limpio y modular |
+| **Speed** | Tiempo de carga | <3s ideal |
+| **Best Practices** | Estándares Web | Código semántico |
+
+### Checklist Final (Sprint 3)
+
+- [ ] ✅ Página desplegada en producción
+- [ ] ✅ URL funciona correctamente
+- [ ] ✅ **Score global ≥ 90/100**
+- [ ] ✅ **Tamaño CSS < 50KB**
+- [ ] ✅ **Peticiones HTTP < 20**
+- [ ] ✅ **Tiempo de carga < 3s**
+- [ ] ✅ **Cero warnings de accesibilidad**
+- [ ] ✅ Documento de auditoría guardado en `/docs/YELLOW_LAB_AUDIT.md`
+
+### Documento de Auditoría
+
+```markdown
+# 📊 Auditoría Yellow Lab Tools — Sprint 3
+
+**Fecha:** 04/06/2026  
+**URL Auditada:** https://[tu-dominio].com  
+**Responsable:** Ana Belén  
+
+## Resultados
+
+| Métrica | Score | Objetivo | ✅/❌ |
+|---|---|---|---|
+| Global | 94/100 | ≥90 | ✅ |
+| Page Size | 45KB | <50KB | ✅ |
+| Requests | 15 | <20 | ✅ |
+| Speed | 2.8s | <3s | ✅ |
+| Best Practices | 95/100 | ≥90 | ✅ |
+
+## Observaciones
+
+- [Notas sobre optimizaciones realizadas]
+- [Posibles mejoras futuras]
+
+## Firmado
+
+Ana Belén (Scrum Master) — 04/06/2026
+```
+
+---
+
+## 📋 Política de Trazabilidad
+
+### Tres Capas de Documentación
+
+#### 1️⃣ spec.md — Plano Técnico (Corta Vida)
+
+| Aspecto | Detalles |
+|---|---|
+| **Qué es** | Contrato técnico temporal (máx. 10 líneas) |
+| **Vive en** | Rama `dev` local |
+| **Duración** | Efímera — se elimina al terminar |
+| **Propósito** | Guiar paso actual |
+
+#### 2️⃣ Git Log — Histórico Técnico (Automático)
+
+Mensajes semánticos en terminal:
+
+```bash
+feat: afegit component navbar responsiu
+fix: corregit contraste WCAG enlace footer
+style: actualitzades variables color
+chore: setup astro i npm dependencies
+```
+
+#### 3️⃣ PRODUCT_LOG.md — Bitácora Comercial (Acumulativa)
+
+Raíz del proyecto, actualizar obligatoriamente al terminar cada funcionalidad:
+
+```markdown
+## Sprint 1 - Completado (Jun 01-07)
+
+✅ **Layout + Base CSS**
+- Esqueleto semántico HTML5
+- Variables color crema/marrón
+- i18n catalán activo
+
+✅ **Navbar**
+- Responsivo fijo (sticky)
+- WCAG AA validado
+
+⏳ **Footer** (Por hacer)
+- [Descripción de progreso]
+```
+
+---
+
+## ⚠️ Líneas Rojas Finales
+
+### Prohibido en Código Visual
+
+❌ Comentarios metodológicos  
+❌ Explicaciones de flujos  
+❌ Textos de gestión interna  
+❌ Hardcoded strings (todo en `ca.json`)  
+❌ Tailwind / Bootstrap / Sass  
+
+### Obligatorio
+
+✅ Código limpio  
+✅ Textos desde `src/i18n/ca.json`  
+✅ CSS puro nativo  
+✅ Variables globales  
+✅ WCAG AA cumplido  
 
 ---
 
