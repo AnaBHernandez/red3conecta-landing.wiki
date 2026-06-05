@@ -30,20 +30,24 @@ Aquí encontrarás toda la información necesaria para configurar tu entorno, se
 
 Bienvenidas al entorno de desarrollo de **Red3Conecta**. Para mantener el repositorio limpio y evitar conflictos de código, todas debemos seguir estas directrices estrictas.
 
-### 1. Configuración del Repositorio Local
+### 1. Política de Ramas
 
-#### En Ubuntu 24.04 LTS
+| Rama | Descripción |
+|---|---|
+| **main** | Rama sagrada de producción. **PROHIBIDO** hacer commits directos o push aquí. |
+| **dev** | Rama de integración donde se unifica el trabajo de los Sprints. |
+| **landing-page** | Rama compartida donde trabaja TODO el equipo. Nace de `dev` al inicio de cada Sprint. |
+
+---
+
+### 2. Configuración del Repositorio Local
+
+#### PRIMERA VEZ (todas):
 
 ```bash
-# 1. Clonar el repositorio
 git clone https://github.com/AnaBHernandez/red3conecta-landing.git
 cd red3conecta-landing
-
-# 2. Sincronizar e ir a la rama de integración
-git fetch origin
-git checkout dev
-
-# 3. Instalar dependencias
+git checkout landing-page
 npm install
 ```
 
@@ -52,23 +56,62 @@ npm install
 ```bash
 git clone https://github.com/AnaBHernandez/red3conecta-landing.git
 cd red3conecta-landing
-git checkout dev
+git checkout landing-page
 npm install
 ```
 
-## 🌿 Política de Ramas (Git Flow Simplificado)
+---
 
-### Rama Compartida: `landing-page`
-- **Origen:** Nace de `dev` al inicio de cada Sprint
-- **Propósito:** Una sola rama donde trabaja TODO el equipo
-- **Regla de Oro:** Nadie toca `main` ni `dev` directamente
+### 3. Flujo de Trabajo (Cintia, Paula, Jessica)
 
-## 📋 Protocolo OBLIGATORIO Antes de Hacer Push
-
-Cada integrante DEBE ejecutar esto en terminal antes de subir código:
+#### ANTES de empezar a trabajar:
 
 ```bash
-# 1. Traer cambios de compañeras
+# Verificar que estás en landing-page
+git branch
+
+# Si no estás en landing-page:
+git checkout landing-page
+```
+
+#### MIENTRAS trabajas tu componente:
+
+1. Creas/editas tu componente en `src/components/`
+2. Guardas los cambios locales
+
+#### ANTES de hacer push - PROTOCOLO OBLIGATORIO:
+
+**Ejecuta esto en terminal (en este orden):**
+
+```bash
+# 1. Validar que compila
+npm run build
+
+# 2. Testear localmente
+npm run dev
+# (Abre localhost:3000 en navegador y verifica que funciona)
+
+# 3. Si TODO está OK, hacer push
+git add .
+git commit -m "feat: descripción breve de tu componente"
+git push origin landing-page
+```
+
+⚠️ **REGLAS DE ORO:**
+- Si `npm run build` falla → **NO hagas push.** Resuelve el error primero.
+- Si `npm run dev` muestra error → **NO hagas push.** Avisa a Ana Belén.
+
+**Cuando terminas tu componente:** Fin. No haces más cambios en Git.
+
+---
+
+### 4. Flujo Final (Ana Belén - Scrum Master)
+
+Cuando TODAS terminen sus componentes:
+
+```bash
+# 1. Traer todos los cambios
+git checkout landing-page
 git pull origin landing-page
 
 # 2. Validar que compila
@@ -76,89 +119,20 @@ npm run build
 
 # 3. Testear localmente
 npm run dev
-# (Abre localhost:3000 y verifica que funciona)
+# (Verificación visual completa de todos los componentes)
 
-# 4. Si TODO OK, hacer push
-git add .
-git commit -m "feat: descripción de tu componente"
-git push origin landing-page
-```
-
-⚠️ **Si `npm run build` falla:** NO hagas push. Resuelve el error en local primero.
-⚠️ **Si `npm run dev` muestra error:** NO hagas push. Avisa a Ana Belén.
-
-## Flujo Final (Ana Belén)
-
-Cuando TODAS terminen sus componentes:
-```bash
-git checkout landing-page
-git pull origin landing-page
-npm run build
-npm run dev
-# Verificación final...
+# 4. Si TODO está OK, integrar a dev
 git checkout dev
 git merge landing-page
 git push origin dev
-# Luego: merge a main
+
+# 5. Luego mergear a main (Sprint 3)
+git checkout main
+git merge dev
+git push origin main
 ```
 
-### 3. 📋 Asignación de Ramas por Tarea del Backlog
-
-👩‍💻 Ana Belén (Scrum Master & Integración)
-
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
-|---|---|---|
-| #13 | [TASK] Componente Navbar.astro - Maquetación, Estilos e i18n (Sprint 1) | 🟢 FUSIONADO EN DEV (PR #28) |
-| #12 | [TASK] Inicialización del Entorno, Layout.astro y Base CSS (Sprint 1) | 🟢 COMPLETADO EN DEV |
-| #18 | [TASK] Diseño del Plan de Pruebas Base y Criterios WCAG AA (Sprint 1) | git checkout -b feature/qa-plan-wcag |
-| #19 | [TASK] Componente Hero.astro - Maquetación, Estilos e i18n (Sprint 2) | git checkout -b feature/hero |
-| #23 | [TASK] Control de Calidad y Revisión de Secciones Centrales (Sprint 2) | git checkout -b feature/qa-sprint2 |
-| #27 | [TASK] Gestión de Integración, Git Merges y Despliegue en Producción (Sprint 3) | git checkout -b feature/git-merge-main |
-
-#### 👩‍💻 Cintia (Desarrolladora Frontend)
-
-| ID Task | Tarea Oficial | Estado / Comando |
-|---|---|---|
-| #14 | Footer.astro - Sprint 1 | `git checkout -b feature/footer` |
-| #20 | About.astro - Sprint 2 | `git checkout -b feature/about` |
-
-#### 👩‍💻 Paula (Gestora de Proyecto & Diseño)
-
-| ID Task | Tarea Oficial | Estado / Comando |
-|---|---|---|
-| #17 | Figma Assets - Sprint 1 | `git checkout -b feature/figma-assets` |
-| #21 | Challenges.astro - Sprint 2 | `git checkout -b feature/challenges` |
-| #22 | Ally.astro - Sprint 2 | `git checkout -b feature/ally` |
-| #26 | Brand Visual Test - Sprint 3 | `git checkout -b feature/brand-visual-test` |
-
-#### 👩‍💻 Jessica (Desarrolladora Frontend)
-
-| ID Task | Tarea Oficial | Estado / Comando |
-|---|---|---|
-| #24 | Ecosystem.astro - Sprint 3 | `git checkout -b feature/ecosystem` |
-| #25 | Partners.astro - Sprint 3 | `git checkout -b feature/partners` |
-
-**Nota:** Siempre `git checkout dev` + `git pull origin dev` antes de crear tu rama.
-
-### 4. Flujo de Trabajo Diario
-
-```bash
-# 1. Actualizar la rama dev
-git checkout dev
-git pull origin dev
-
-# 2. Crear tu rama de trabajo
-git checkout -b feature/tu-rama-asignada
-
-# 3. Hacer cambios y guardar
-git add .
-git commit -m "feat: descripción atómica del componente"
-
-# 4. Subir tu rama a GitHub
-git push origin feature/tu-rama-asignada
-```
-
-Al terminar, abre una **Pull Request (PR)** apuntando hacia `dev`.
+---
 
 ### 5. 🧩 Coordinación de Props y Contrato de Componentes
 
@@ -177,6 +151,8 @@ const { icon, title, description, highlighted = false } = Astro.props;
 ```
 
 **Punto de ensamblaje único:** `src/pages/index.astro` (importa y ordena componentes, nada más).
+
+---
 
 ### 6. Líneas Rojas del Desarrollo Visual
 
@@ -305,7 +281,7 @@ a:active {
 | Actividad | Responsable | Dónde |
 |---|---|---|
 | Redactar criterios de validación | Ana Belén + Paula | Documento compartido |
-| Auditar visualmente componentes | Ana Belén + Paula | `localhost:4321` + Inspector |
+| Auditar visualmente componentes | Ana Belén + Paula | `localhost:3000` + Inspector |
 | Validar contra Figma | Ana Belén + Paula | Lado a lado |
 
 ### 📋 Checklist de Validación (por componente)
@@ -344,7 +320,7 @@ a:active {
 
 ### ¿Qué es?
 
-**Yellow Lab Tools** es un analizador web **gratuito** y **open-source** que audita tu página en rendimiento y calidad frontend de forma muy específica.
+**Yellow Lab Tools** es un analizador web **gratuito** y **open-source** que audita tu página en rendimiento y calidad frontend.
 
 **Enlace:** https://yellowlab.tools/
 
@@ -352,19 +328,15 @@ a:active {
 
 #### Paso 1️⃣ — Desplegar la Página
 
-Asegúrate de que Red3Conecta está publicada en producción:
-- URL lista y accesible públicamente
-- Ej: `https://red3conecta.com` o similar
+Asegúrate de que Red3Conecta está publicada en producción con URL accesible públicamente.
 
 #### Paso 2️⃣ — Ir a Yellow Lab Tools
 
 1. Accede a https://yellowlab.tools/
-2. Pega el enlace completo de la página en el campo de entrada
+2. Pega el enlace completo de la página
 3. Haz clic en **"Audit"**
 
 #### Paso 3️⃣ — Revisar el Informe
-
-Yellow Lab Tools te proporciona un **score global** y auditorías específicas:
 
 | Métrica | Qué Audita | Objetivo |
 |---|---|---|
@@ -377,11 +349,8 @@ Yellow Lab Tools te proporciona un **score global** y auditorías específicas:
 
 ### Checklist Final (Sprint 3)
 
-Antes de hacer merge a `main`:
-
 - [ ] ✅ Página desplegada en producción
 - [ ] ✅ URL funciona correctamente
-- [ ] ✅ Pegado enlace en Yellow Lab Tools
 - [ ] ✅ **Score global ≥ 90/100**
 - [ ] ✅ **Tamaño CSS < 50KB**
 - [ ] ✅ **Peticiones HTTP < 20**
@@ -390,8 +359,6 @@ Antes de hacer merge a `main`:
 - [ ] ✅ Documento de auditoría guardado en `/docs/YELLOW_LAB_AUDIT.md`
 
 ### Documento de Auditoría
-
-Guardar siempre los resultados:
 
 ```markdown
 # 📊 Auditoría Yellow Lab Tools — Sprint 3
