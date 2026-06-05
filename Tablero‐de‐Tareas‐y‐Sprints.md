@@ -22,7 +22,7 @@ Selecciona la sección que necesites consultar para trabajar en tus tareas asign
 | Paula | Gestora de Proyecto | Coordinación general y plazos de entrega. |
 | Ana Belén | Scrum Master | Facilitadora del equipo, resolución de bloqueos y Git. |
 | Cintia | Desarrolladora Frontend | Maquetación de componentes visuales asignados. |
-| Jessica | Desarrolladora Frontend & QA | Maquetación de componentes visuales asignados y Calidad. |
+| Jessica | Desarrolladora Frontend & QA | Maquetación de componentes visuales asignados. |
 
 ---
 
