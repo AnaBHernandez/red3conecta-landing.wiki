@@ -56,13 +56,51 @@ git checkout dev
 npm install
 ```
 
-### 2. Política de Ramas (Git Flow Simplificado)
+## 🌿 Política de Ramas (Git Flow Simplificado)
 
-| Rama | Descripción |
-|---|---|
-| **main** | Rama sagrada de producción. **PROHIBIDO** hacer commits directos o push aquí. |
-| **dev** | Rama de integración donde se unifica el trabajo de los Sprints. |
-| **feature/*** | Ramas de funcionalidad. Cada componente se programa en una rama independiente nacida de `dev`. |
+### Rama Compartida: `landing-page`
+- **Origen:** Nace de `dev` al inicio de cada Sprint
+- **Propósito:** Una sola rama donde trabaja TODO el equipo
+- **Regla de Oro:** Nadie toca `main` ni `dev` directamente
+
+## 📋 Protocolo OBLIGATORIO Antes de Hacer Push
+
+Cada integrante DEBE ejecutar esto en terminal antes de subir código:
+
+```bash
+# 1. Traer cambios de compañeras
+git pull origin landing-page
+
+# 2. Validar que compila
+npm run build
+
+# 3. Testear localmente
+npm run dev
+# (Abre localhost:3000 y verifica que funciona)
+
+# 4. Si TODO OK, hacer push
+git add .
+git commit -m "feat: descripción de tu componente"
+git push origin landing-page
+```
+
+⚠️ **Si `npm run build` falla:** NO hagas push. Resuelve el error en local primero.
+⚠️ **Si `npm run dev` muestra error:** NO hagas push. Avisa a Ana Belén.
+
+## Flujo Final (Ana Belén)
+
+Cuando TODAS terminen sus componentes:
+```bash
+git checkout landing-page
+git pull origin landing-page
+npm run build
+npm run dev
+# Verificación final...
+git checkout dev
+git merge landing-page
+git push origin dev
+# Luego: merge a main
+```
 
 ### 3. 📋 Asignación de Ramas por Tarea del Backlog
 
