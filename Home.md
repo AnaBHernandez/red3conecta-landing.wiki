@@ -36,7 +36,7 @@ El desarrollo se articula mediante un modelo de orquestación híbrido que combi
 | **Paula** | Gestora de Proyecto | Coordinación general, validación de diseño conceptual y plazos de entrega. |
 | **Ana Belén** | Scrum Master | Facilitadora del equipo, resolución de bloqueos lógicos, control del flujo Git e i18n. |
 | **Cynthia** | Desarrolladora Frontend | Maquetación semántica y desarrollo de componentes visuales en CSS puro. |
-| **Jessica** | Desarrolladora Frontend & QA | Auditoría técnica, pruebas físicas de responsive/i18n en local y aprobaciones de PRs. |
+| **Jessica** | Jessica | Desarrolladora Frontend | Maquetación de componentes visuales asignados. |
 
 ### 🤖 Ecosistema de Orquestación (IA)
 * **Gemini (Nube):** Arquitecto Senior y Mentor. Encargado de la validación de la lógica, revisión de specs técnicas, control de calidad y Red Teaming.
