@@ -51,77 +51,67 @@ git checkout landing-page
 npm install
 ```
 ---
+### MIENTRAS trabajas tu componente
 
-### 3. Flujo de Trabajo (Cintia, Paula, Jessica)
-
-#### ANTES de empezar a trabajar:
-
-```bash
-# Verificar que estás en landing-page
-git branch
-
-# Si no estás en landing-page:
-git checkout landing-page
-```
-
-#### MIENTRAS trabajas tu componente:
-
-1. Creas/editas tu componente en `src/components/`
-2. Guardas los cambios locales
-
-#### ANTES de hacer push - PROTOCOLO OBLIGATORIO:
-
-**Ejecuta esto en terminal (en este orden):**
-
-```bash
-# 1. Validar que compila
-npm run build
-
-# 2. Testear localmente
-npm run dev
-# (Abre localhost:3000 en navegador y verifica que funciona)
-
-# 3. Si TODO está OK, hacer push
-git add .
-git commit -m "feat: descripción breve de tu componente"
-git push origin landing-page
-```
-
-⚠️ **REGLAS DE ORO:**
-- Si `npm run build` falla → **NO hagas push.** Resuelve el error primero.
-- Si `npm run dev` muestra error → **NO hagas push.** Avisa a Ana Belén.
-
-**Cuando terminas tu componente:** Fin. No haces más cambios en Git.
+En tu **editor de código** (VS Code):
+1. Crea o edita tu componente en `src/components/TuComponente.astro`
+2. Añade estilos CSS Puro en `<style>` dentro del archivo
+3. Añade textos en `src/i18n/ca.json` (catalán)
+4. Guarda los cambios
 
 ---
 
-### 4. Flujo Final (Ana Belén - Scrum Master)
+### ANTES de hacer push (OBLIGATORIO)
+
+En tu **terminal local** (en tu máquina):
+
+```bash
+# 1. Validar que compila sin errores
+npm run build
+
+# 2. Ver cómo se ve localmente en tu navegador
+npm run dev
+# Abre http://localhost:4321 en tu navegador
+# Verifica que tu componente se vea bien
+# Si algo no funciona, corrígelo en tu editor
+
+# 3. Si TODO está OK (sin errores, se ve bien), hacer push
+git add .
+git commit -m "feat: descripción breve de tu componente"
+git push origin landing-page
+
+```
+
+**⚠️ REGLAS DE ORO:**
+- Si `npm run build` falla → **NO hagas push.** Arregla el error primero.
+- Si `npm run dev` muestra error en navegador → **NO hagas push.** Avisa a Ana Belén.
+- Si todo compila y se ve bien → **Fin. No hagas más cambios en Git.**
+
+```
+---
+
+## Para Ana Belén (Scrum Master)
 
 Cuando TODAS terminen sus componentes:
 
 ```bash
-# 1. Traer todos los cambios
+# 1. En tu laptop, descargar todos los cambios de landing-page
 git checkout landing-page
 git pull origin landing-page
 
 # 2. Validar que compila
 npm run build
 
-# 3. Testear localmente
+# 3. Ver cómo se ve en tu navegador
 npm run dev
-# (Verificación visual completa de todos los componentes)
+# Abre http://localhost:4321 en tu navegador
+# Verifica visualmente todos los componentes
 
 # 4. Si TODO está OK, integrar a dev
 git checkout dev
 git merge landing-page
 git push origin dev
-
-# 5. Luego mergear a main (Sprint 3)
-git checkout main
-git merge dev
-git push origin main
 ```
-
 ---
 
 ### 5. 🧩 Coordinación de Props y Contrato de Componentes
