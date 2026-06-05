@@ -52,7 +52,7 @@ npm install
 ```bash
 git clone https://github.com/AnaBHernandez/red3conecta-landing.git
 cd red3conecta-landing
-git checkout dev
+git checkout landing-page
 npm install
 ```
 
