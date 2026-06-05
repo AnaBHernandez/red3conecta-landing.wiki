@@ -246,6 +246,7 @@ Componentes con `sticky` o `fixed` deben llevar fondo sólido:
 | **Ally.astro** | Sprint 2 | @Paula | Iconos/gráficos, transiciones CSS nativas. | ⚪ POR HACER |
 | **Ecosystem.astro** | Sprint 3 | @Jessica | Red innovación, botones `:hover` interactivos. | ⚪ POR HACER |
 | **Partners.astro** | Sprint 3 | @Jessica | Logotipos colaboradores, grid flexible responsiva. | ⚪ POR HACER |
+| **Impact.astro** | Sprint 2 | @Paula | Sección "Impacto Esperado" con KPIs visuales: +200 usuàries, +23 entitats, -50% temps, +30% autonomia, 9+ ciclos, SROI 3.5:1-5:1. Tarjetas con números destacados, responsive, i18n. | ⚪ POR HACER |
 
 ---
 
