@@ -50,16 +50,6 @@ cd red3conecta-landing
 git checkout landing-page
 npm install
 ```
-
-#### En Windows (Git Bash o CMD)
-
-```bash
-git clone https://github.com/AnaBHernandez/red3conecta-landing.git
-cd red3conecta-landing
-git checkout landing-page
-npm install
-```
-
 ---
 
 ### 3. Flujo de Trabajo (Cintia, Paula, Jessica)
