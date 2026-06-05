@@ -62,68 +62,77 @@ npm install
 |---|---|
 | **main** | Rama sagrada de producción. **PROHIBIDO** hacer commits directos o push aquí. |
 | **dev** | Rama de integración donde se unifica el trabajo de los Sprints. |
-| **feature/*** | Ramas de funcionalidad. Cada componente se programa en una rama independiente nacida de `dev`. |
+| landing-page | Rama compartida donde trabaja TODO el equipo. Nace de `dev` al inicio de cada Sprint. |
 
 ### 3. 📋 Asignación de Ramas por Tarea del Backlog
+### 🌿 Rama Compartida: `landing-page`
 
-Busca tu nombre en la lista para revisar tus tareas asignadas en el Backlog y copia el comando exacto en tu terminal para crear la rama de trabajo correspondiente:
+Todas las tareas se trabajan en la **misma rama compartida**: `landing-page`
 
-#### 👩‍💻 Ana Belén (Scrum Master & Integración)
+**Comandos iniciales (Solo Ana - una sola vez):**
+```bash
+git checkout dev
+git pull origin dev
+git checkout -b landing-page
+git push -u origin landing-page
+```
 
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
-|---|---|---|
-| #13 | [TASK] Componente Navbar.astro - Maquetación, Estilos e i18n (Sprint 1) | 🟢 FUSIONADO EN DEV (PR #28) |
-| #12 | [TASK] Inicialización del Entorno, Layout.astro y Base CSS (Sprint 1) | 🟢 COMPLETADO EN DEV |
-| #18 | [TASK] Diseño del Plan de Pruebas Base y Criterios WCAG AA (Sprint 1) | `git checkout -b feature/qa-plan-wcag` |
-| #19 | [TASK] Componente Hero.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/hero` |
-| #23 | [TASK] Control de Calidad y Revisión de Secciones Centrales (Sprint 2) | `git checkout -b feature/qa-sprint2` |
-| #27 | [TASK] Gestión de Integración, Git Merges y Despliegue en Producción (Sprint 3) | `git checkout -b feature/git-merge-main` |
+**Para el resto del equipo:**
+```bash
+git fetch origin
+git checkout landing-page
+```
 
-#### 👩‍💻 Cintia (Desarrolladora Frontend)
-
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
-|---|---|---|
-| #14 | [TASK] Componente Footer.astro - Maquetación, Estilos e i18n (Sprint 1) | `git checkout -b feature/footer` |
-| #20 | [TASK] Componente About.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/about` |
-
-#### 👩‍💻 Paula (Gestora de Proyecto & Diseño)
-
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
-|---|---|---|
-| #17 | [TASK] Extracción, Optimización de Gráficos y Guía Visual del Figma (Sprint 1) | `git checkout -b feature/figma-assets` |
-| #21 | [TASK] Componente Challenges.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/challenges` |
-| #22 | [TASK] Componente Ally.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/ally` |
-| #26 | [TASK] Gestión de Recursos de Marca y Apoyo en Testeo Visual (Sprint 3) | `git checkout -b feature/brand-visual-test` |
-
-#### 👩‍💻 Jessica (Desarrolladora Frontend & QA)
-
-| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
-|---|---|---|
-| #24 | [TASK] Componente Ecosystem.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/ecosystem` |
-| #25 | [TASK] Componente Partners.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/partners` |
-
-**Nota:** Recuerda ejecutar siempre `git checkout dev` y `git pull origin dev` antes de lanzar el comando de tu rama para asegurarte de que naces desde la base limpia y actualizada.
 
 ### 4. Flujo de Trabajo Diario
 
+## 4. Protocolo OBLIGATORIO Antes de Hacer Push
+
+**ANTES de subir cualquier código, CADA integrante DEBE ejecutar:**
+
 ```bash
-# 1. Actualizar la rama dev
-git checkout dev
-git pull origin dev
+# 1. Traer cambios de compañeras
+git pull origin landing-page
 
-# 2. Crear tu rama de trabajo
-# (Busca tu comando personalizado en las tablas del Punto 3)
-git checkout -b feature/tu-rama-asignada
+# 2. Validar que compila
+npm run build
 
-# 3. Hacer cambios y guardar
+# 3. Testear localmente
+npm run dev
+# (Abre localhost:3000 en navegador y verifica que funciona)
+
+# 4. Si TODO está OK, hacer push
 git add .
-git commit -m "feat: descripción atómica del componente"
-
-# 4. Subir tu rama a GitHub
-git push origin feature/tu-rama-asignada
+git commit -m "feat: descripción breve de tu componente"
+git push origin landing-page
 ```
 
-**Nota:** Al terminar, abre una **Pull Request (PR)** apuntando hacia la rama `dev` para coordinar la revisión conjunta con la Scrum Master.
+⚠️ **REGLAS DE ORO:**
+- Si `npm run build` falla → NO hagas push. Resuelve el error primero.
+- Si `npm run dev` muestra error → NO hagas push. Avisa a Ana Belén.
+- Siempre haz `git pull` ANTES de push (evita conflictos).
+
+## 5. Flujo Final (Ana Belén - Verificación)
+
+Cuando TODAS terminen sus componentes:
+
+```bash
+git checkout landing-page
+git pull origin landing-page
+npm run build
+npm run dev
+# Verificación visual completa...
+
+# Si TODO OK:
+git checkout dev
+git merge landing-page
+git push origin dev
+
+# Luego merge a main (Sprint 3)
+git checkout main
+git merge dev
+git push origin main
+```
 
 ### 5. Líneas Rojas del Desarrollo Visual
 
