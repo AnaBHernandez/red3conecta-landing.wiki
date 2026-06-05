@@ -74,6 +74,7 @@ Busca tu nombre en la lista para revisar tus tareas asignadas en el Backlog y co
 |---|---|---|
 | #13 | [TASK] Componente Navbar.astro - Maquetación, Estilos e i18n (Sprint 1) | 🟢 FUSIONADO EN DEV (PR #28) |
 | #12 | [TASK] Inicialización del Entorno, Layout.astro y Base CSS (Sprint 1) | 🟢 COMPLETADO EN DEV |
+| #18 | [TASK] Diseño del Plan de Pruebas Base y Criterios WCAG AA (Sprint 1) | `git checkout -b feature/qa-plan-wcag` |
 | #19 | [TASK] Componente Hero.astro - Maquetación, Estilos e i18n (Sprint 2) | `git checkout -b feature/hero` |
 | #23 | [TASK] Control de Calidad y Revisión de Secciones Centrales (Sprint 2) | `git checkout -b feature/qa-sprint2` |
 | #27 | [TASK] Gestión de Integración, Git Merges y Despliegue en Producción (Sprint 3) | `git checkout -b feature/git-merge-main` |
@@ -98,7 +99,6 @@ Busca tu nombre en la lista para revisar tus tareas asignadas en el Backlog y co
 
 | ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
 |---|---|---|
-| #18 | [TASK] Diseño del Plan de Pruebas Base y Criterios WCAG AA (Sprint 1) | `git checkout -b feature/qa-plan-wcag` |
 | #24 | [TASK] Componente Ecosystem.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/ecosystem` |
 | #25 | [TASK] Componente Partners.astro - Maquetación, Estilos e i18n (Sprint 3) | `git checkout -b feature/partners` |
 
