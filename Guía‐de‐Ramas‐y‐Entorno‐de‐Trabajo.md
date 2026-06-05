@@ -66,15 +66,16 @@ npm install
 
 ### 3. 📋 Asignación de Ramas por Tarea del Backlog
 
-#### 👩‍💻 Ana Belén (Scrum Master & Integración)
+👩‍💻 Ana Belén (Scrum Master & Integración)
 
-| ID Task | Tarea Oficial | Estado / Comando |
+| ID Task | Tarea Oficial del Backlog | Estado / Comando de Consola |
 |---|---|---|
-| #13 | Navbar.astro - Sprint 1 | 🟢 FUSIONADO (PR #28) |
-| #12 | Layout.astro + Base CSS - Sprint 1 | 🟢 COMPLETADO |
-| #19 | Hero.astro - Sprint 2 | `git checkout -b feature/hero` |
-| #23 | QA Sprint 2 | `git checkout -b feature/qa-sprint2` |
-| #27 | Git Merges + Despliegue - Sprint 3 | `git checkout -b feature/git-merge-main` |
+| #13 | [TASK] Componente Navbar.astro - Maquetación, Estilos e i18n (Sprint 1) | 🟢 FUSIONADO EN DEV (PR #28) |
+| #12 | [TASK] Inicialización del Entorno, Layout.astro y Base CSS (Sprint 1) | 🟢 COMPLETADO EN DEV |
+| #18 | [TASK] Diseño del Plan de Pruebas Base y Criterios WCAG AA (Sprint 1) | git checkout -b feature/qa-plan-wcag |
+| #19 | [TASK] Componente Hero.astro - Maquetación, Estilos e i18n (Sprint 2) | git checkout -b feature/hero |
+| #23 | [TASK] Control de Calidad y Revisión de Secciones Centrales (Sprint 2) | git checkout -b feature/qa-sprint2 |
+| #27 | [TASK] Gestión de Integración, Git Merges y Despliegue en Producción (Sprint 3) | git checkout -b feature/git-merge-main |
 
 #### 👩‍💻 Cintia (Desarrolladora Frontend)
 
