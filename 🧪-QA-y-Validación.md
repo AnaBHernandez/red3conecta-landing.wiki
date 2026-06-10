@@ -1,3 +1,5 @@
+# 🧪 QA y Validación
+
 Checklist que debes cumplir antes de hacer push.
 
 ---
