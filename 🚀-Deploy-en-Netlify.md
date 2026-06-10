@@ -90,3 +90,30 @@ Netlify detectará el push automáticamente y desplegará.
 ## 🔗 URL Oficial
 
 Cuando esté en producción:
+
+---
+
+## 🔐 Política de Deploy (DECIDIR CON EQUIPO)
+
+### ¿Quién puede desplegar?
+- [ ] Solo Ana Belén (Scrum Master)
+- [ ] Ana Belén + Paula (Project Manager)
+- [ ] Todo el equipo
+
+### ¿Cuándo se deploya?
+- [ ] Manual (cuando lo decide Ana)
+- [ ] Automático en push a main
+- [ ] Solo después de QA completado (#18)
+
+### Proceso de Autorización
+- [ ] Quien deployea avisa al equipo
+- [ ] Se espera aprobación antes (si es manual)
+- [ ] Rollback: si algo falla, revertir inmediatamente a versión anterior
+
+### Acceso a Netlify
+- Ana Belén: Owner
+- Paula: ?
+- Cintia: ?
+- Jessica: ?
+
+### URL Oficial (cuando esté en vivo)
