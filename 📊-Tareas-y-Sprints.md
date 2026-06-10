@@ -30,16 +30,11 @@
 | #31 | Mejoras de Estilos Dinámicos | Equipo | ⏳ EN CURSO |
 | #26 | Gestión de Recursos de Marca | Paula | ⏳ SIGUIENTE |
 | #27 | Git Merges + Deploy Netlify | Ana Belén | ⏳ SIGUIENTE |
-| #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | ⏳ SIGUIENTE |
+| #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | 🔍 EN REVISIÓN |
 
 ---
-## 📋 Auditoría y QA
-| ID | Tarea | Asignado | Estado |
-|---|---|---|
-| #18 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | 🔍 EN REVISIÓN |
 
 ## ✅ Criterios DoD (Todos los componentes)
-
 ✅ Responsive (desktop + móvil ≤375px)  
 ✅ WCAG AA confirmado  
 ✅ 100% textos migrados a ca.json  
