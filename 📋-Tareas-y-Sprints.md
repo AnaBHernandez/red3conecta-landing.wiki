@@ -1,48 +1,46 @@
----
+# 📋 Tareas y Sprints (CORREGIDO)
 
-## Sprint 1 — TERMINADO
-
-| Componente | Asignado a | Estado |
-|---|---|---|
-| Layout + Base CSS | Ana Belén | ✅ HECHO |
-| Navbar | Ana Belén | ✅ HECHO |
-| Footer | Cintia |  ✅ HECHO |
-
----
-
-## Sprint 2 — EN CURSO
-
-| Componente | Asignado a | Estado |
-|---|---|---|
-| Hero | Ana Belén | ✅ HECHO |
-| About | Cintia | ✅ HECHO |
-| Challenges | Paula | ✅ HECHO |
-| Ally | Paula | ✅ HECHO |
-| Impact | Paula | ✅ HECHO |
-| Sectionseven.astro | Jessica | ✅ HECHO |
-| Sectioneight.astro  | Jessica | ✅ HECHO | 
-| Sectionnine.astro  | Jessica | ✅ HECHO |
+## Sprint 1 — ✅ TERMINADO
+| ID | Componente | Asignado | Estado |
+|---|---|---|---|
+| #12 | Layout + Base CSS | Ana Belén | ✅ HECHO |
+| #13 | Navbar.astro | Ana Belén | ✅ HECHO |
+| #14 | Footer.astro | Cintia | ✅ HECHO |
 
 ---
 
-## Sprint 3 — FINAL
-
-| Componente | Asignado a | Estado |
-
-
-
----
-
-## Criterios de Aceptación (DoD)
-
-Cada componente debe cumplir:
-
-- ✅ Responsive (desktop + móvil ≤375px)
-- ✅ WCAG AA (accesibilidad)
-- ✅ 100% textos en `ca.json`
-- ✅ CSS Puro, sin frameworks
-- ✅ Sin errores en `npm run build`
+## Sprint 2 — ✅ COMPONENTES LISTOS (Mejoras en curso)
+| ID | Componente | Asignado | Estado |
+|---|---|---|---|
+| #19 | Hero.astro | Ana Belén | ✅ Maquetación OK → Mejoras |
+| #20 | About.astro | Cintia | ✅ Maquetación OK → Mejoras |
+| #22 | Sectionfour.astro (Challenges) | Paula | ✅ Maquetación OK → Mejoras |
+| #21 | Sectionfive.astro (Ally) | Paula | ✅ Maquetación OK → Mejoras |
+| #29 | Sectionsix.astro (Impact) | Paula | ✅ Maquetación OK → Mejoras |
+| #24 | Sectioneight.astro (Ecosystem) | Jessica | ✅ Maquetación OK → Mejoras |
+| #25 | Sectionseven.astro (Partners) | Jessica | ✅ Maquetación OK → Mejoras |
+| #? | Sectionnine.astro | Jessica | ✅ Maquetación OK → Mejoras |
 
 ---
 
-**Última actualización:** Junio 2026 | **Ana Belén**
+## Sprint 3 — 📋 MEJORAS, QA Y DEPLOY
+| ID | Tarea | Asignado | Estado |
+|---|---|---|---|
+| #18 | Migración i18n (ca.json mejorado) | Equipo | ⏳ EN CURSO |
+| #28 | Mejoras de estilos dinámicos | Equipo | ⏳ EN CURSO |
+| #23 | QA WCAG AA + Testing | Ana Belén | ⏳ SIGUIENTE |
+| #26 | Gestión de Recursos Marca | Paula | ⏳ SIGUIENTE|
+| #27 | Git Merges + Deploy Netlify | Ana Belén | ⏳ SIGUIENTE|
+
+---
+
+## Criterios DoD (Todos los componentes)
+✅ Responsive (desktop + móvil ≤375px)
+✅ WCAG AA confirmado
+✅ 100% textos migrados a ca.json
+✅ CSS Puro, sin frameworks
+✅ npm run build sin errores
+
+---
+
+**Última actualización:** 10/06/2026 | Ana Belén
