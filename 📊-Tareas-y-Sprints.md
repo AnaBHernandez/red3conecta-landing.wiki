@@ -33,6 +33,10 @@
 | #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | ⏳ SIGUIENTE |
 
 ---
+## 📋 Auditoría y QA
+| ID | Tarea | Asignado | Estado |
+|---|---|---|
+| #18 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | 🔍 EN REVISIÓN |
 
 ## ✅ Criterios DoD (Todos los componentes)
 
