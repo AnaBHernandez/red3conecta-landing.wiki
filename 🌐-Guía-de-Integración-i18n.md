@@ -323,7 +323,7 @@ npm run dev
 
 ## 👤 JESSICA
 
-### Sectionseven.astro (Sprint 3 #24)
+### Sectionseven.astro (Sprint 3 #25)
 
 #### PASO 1: Copia los Textos
 
@@ -389,7 +389,7 @@ npm run dev
 
 ---
 
-### Sectioneight.astro (Sprint 3 #25)
+### Sectioneight.astro (Sprint 3 #24)
 
 #### PASO 1: Copia los Textos
 
@@ -441,7 +441,7 @@ npm run dev
 
 ---
 
-### Sectionnine.astro (Sprint 3 #26)
+### Sectionnine.astro (Sprint 3 #30)
 
 #### PASO 1: Copia los Textos
 
