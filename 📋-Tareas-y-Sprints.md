@@ -1,4 +1,4 @@
-# 📋 Tareas y Sprints (CORREGIDO)
+# 📋 Tareas y Sprints 
 
 ## Sprint 1 — ✅ TERMINADO
 | ID | Componente | Asignado | Estado |
@@ -28,7 +28,7 @@
 |---|---|---|---|
 | #18 | Migración i18n (ca.json mejorado) | Equipo | ⏳ EN CURSO |
 | #31 | Mejoras de estilos dinámicos | Equipo | ⏳ EN CURSO |
-| #23 | QA WCAG AA + Testing | Ana Belén | ⏳ SIGUIENTE |
+| #18 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | ⏳ SIGUIENTE |
 | #26 | Gestión de Recursos Marca | Paula | ⏳ SIGUIENTE|
 | #27 | Git Merges + Deploy Netlify | Ana Belén | ⏳ SIGUIENTE|
 
