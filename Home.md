@@ -1,23 +1,33 @@
-# 🌿 Red3Conecta — Landing Page
+# 🌿 Wiki Red3Conecta — Landing Page
 
-Manual técnico y organizativo para el desarrollo colaborativo del proyecto.
+Documentación técnica obligatoria para el equipo de desarrollo.
+
+---
+
+## 🔗 Índice
+
+1. **[Guía de Trabajo](#)** — Cómo trabajar en landing-page
+2. **[Tareas y Sprints](#)** — Qué hacer en cada sprint
+3. **[Bitácora del Proyecto](#)** — Hitos completados
+4. **[QA y Validación](#)** — Cómo validar antes de push
 
 ---
 
-## 👥 Equipo del Proyecto
-| Nombre | Rol | Responsabilidad |
-| :--- | :--- | :--- |
-| **Paula** | Gestora | Coordinación y QA |
-| **Ana Belén** | Scrum Master | Git, Integración y Auditoría |
-| **Cintia** | Frontend | Maquetación |
-| **Jessica** | Frontend | Maquetación e i18n |
+## 👥 Equipo
 
-## 🔗 Índice de Documentación
-1. [Guía de Trabajo y Git](#)
-2. [Normas de Código (Líneas Rojas)](#)
-3. [Tareas y Sprints](#)
-4. [Control de Calidad (QA)](#)
-5. [Trazabilidad y Bitácora](#)
+- **Paula** — Gestora de Proyecto
+- **Ana Belén** — Scrum Master
+- **Cintia** — Desarrolladora Frontend
+- **Jessica** — Desarrolladora Frontend
 
 ---
-*Última actualización: Junio 2026 | Scrum Master: Ana Belén*
+
+## 🚀 Comienza Aquí
+
+1. Lee **Guía de Trabajo**
+2. Mira **Tareas y Sprints** para tu tarea
+3. Antes de push, usa **QA y Validación**
+
+---
+
+**Última actualización:** Junio 2026 | **Responsable:** Ana Belén Hernández (Scrum Master)
