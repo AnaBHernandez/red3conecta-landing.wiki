@@ -1,5 +1,3 @@
-# 💻 Guía de Trabajo
-
 ---
 
 ## 1. Primera Vez — Clonar el Repo
