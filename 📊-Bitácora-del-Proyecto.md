@@ -1,4 +1,3 @@
-# 📊 Bitácora del Proyecto
 
 Histórico de lo que hemos completado en Red3Conecta.
 
