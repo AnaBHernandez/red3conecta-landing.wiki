@@ -549,4 +549,4 @@ import t from "../i18n/ca.json";
 
 ---
 
-**Última actualización:** Junio 2026 | **Ana Belén Hernández (Scrum Master)**
+**Última actualización:** Junio 2026 | **Ana Belén Hernández (Scrum Master)**
