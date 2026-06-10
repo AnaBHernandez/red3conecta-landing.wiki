@@ -30,13 +30,7 @@
 | #31 | Mejoras de Estilos Dinámicos | Equipo | ⏳ EN CURSO |
 | #26 | Gestión de Recursos de Marca | Paula | ⏳ SIGUIENTE |
 | #27 | Git Merges + Deploy Netlify | Ana Belén | ⏳ SIGUIENTE |
-
----
-
-## QA y Auditoría
-| ID | Tarea | Asignado | Estado |
-|---|---|---|---|
-| #18 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | 🔍 EN REVISIÓN |
+| #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | ⏳ SIGUIENTE |
 
 ---
 
