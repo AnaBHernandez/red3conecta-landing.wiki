@@ -43,4 +43,4 @@
 
 ---
 
-**Última actualización:** 10/06/2026 | Ana Belén
+**Última actualización:** Junio 2026 | **Ana Belén Hernández (Scrum Master)**
