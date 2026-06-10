@@ -1,7 +1,3 @@
-Checklist que debes cumplir antes de hacer push.
-
----
-
 ## ✅ Validación por Componente
 
 Antes de `git push`, verifica:
