@@ -1,5 +1,3 @@
-# 📋 Tareas y Sprints
-
 ---
 
 ## Sprint 1 — EN CURSO
