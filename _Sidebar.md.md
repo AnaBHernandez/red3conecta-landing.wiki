@@ -8,4 +8,3 @@
 * **[i18n — Guía Paso a Paso](Guía-de-Integración-i18n)**
 * **[Deploy en Netlify](Deploy-en-Netlify)**
 * **[QA y Validación](QA-y-Validación)**
-* **[Política de Deploy](Política-de-Deploy)**
