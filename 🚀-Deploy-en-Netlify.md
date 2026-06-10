@@ -87,12 +87,6 @@ Netlify detectará el push automáticamente y desplegará.
 
 ---
 
-## 🔗 URL Oficial
-
-Cuando esté en producción:
-
----
-
 ## 🔐 Política de Deploy (DECIDIR CON EQUIPO)
 
 ### ¿Quién puede desplegar?
@@ -116,4 +110,4 @@ Cuando esté en producción:
 - Cintia: ?
 - Jessica: ?
 
-### URL Oficial (cuando esté en vivo)
+### ## 🔗 URL Oficial (cuando esté en vivo)
