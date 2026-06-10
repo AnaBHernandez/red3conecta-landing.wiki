@@ -19,7 +19,7 @@
 | #29 | Sectionsix.astro (Impact) | Paula | ✅ Maquetación OK → Mejoras |
 | #24 | Sectioneight.astro (Ecosystem) | Jessica | ✅ Maquetación OK → Mejoras |
 | #25 | Sectionseven.astro (Partners) | Jessica | ✅ Maquetación OK → Mejoras |
-| #? | Sectionnine.astro | Jessica | ✅ Maquetación OK → Mejoras |
+| #30 | Sectionnine.astro | Jessica | ✅ Maquetación OK → Mejoras |
 
 ---
 
@@ -27,7 +27,7 @@
 | ID | Tarea | Asignado | Estado |
 |---|---|---|---|
 | #18 | Migración i18n (ca.json mejorado) | Equipo | ⏳ EN CURSO |
-| #28 | Mejoras de estilos dinámicos | Equipo | ⏳ EN CURSO |
+| #31 | Mejoras de estilos dinámicos | Equipo | ⏳ EN CURSO |
 | #23 | QA WCAG AA + Testing | Ana Belén | ⏳ SIGUIENTE |
 | #26 | Gestión de Recursos Marca | Paula | ⏳ SIGUIENTE|
 | #27 | Git Merges + Deploy Netlify | Ana Belén | ⏳ SIGUIENTE|
