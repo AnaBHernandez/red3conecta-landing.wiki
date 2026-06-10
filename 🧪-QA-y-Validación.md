@@ -1,5 +1,3 @@
-# ✅ QA y Validación
-
 Checklist obligatorio antes de hacer `git push origin landing-page`.
 
 **Responsable:** Cada desarrollador valida su componente.  
