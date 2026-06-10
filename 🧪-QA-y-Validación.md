@@ -1,3 +1,11 @@
+# ✅ QA y Validación
+
+Checklist obligatorio antes de hacer `git push origin landing-page`.
+
+**Responsable:** Cada desarrollador valida su componente.  
+**Cuándo:** Después de terminar el componente, antes de push.
+
+---
 ## ✅ Validación por Componente
 
 Antes de `git push`, verifica:
