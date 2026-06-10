@@ -111,3 +111,5 @@ Netlify detectará el push automáticamente y desplegará.
 - Jessica: ?
 
 ### ## 🔗 URL Oficial (cuando esté en vivo)
+
+Última actualización: Junio 2026 | Ana Belén Hernández (Scrum Master)
