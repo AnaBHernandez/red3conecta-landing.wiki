@@ -1,33 +1,35 @@
 ---
 
-## Sprint 1 — EN CURSO
+## Sprint 1 — TERMINADO
 
 | Componente | Asignado a | Estado |
 |---|---|---|
 | Layout + Base CSS | Ana Belén | ✅ HECHO |
 | Navbar | Ana Belén | ✅ HECHO |
-| Footer | Cintia | ⏳ POR HACER |
+| Footer | Cintia |  ✅ HECHO |
 
 ---
 
-## Sprint 2 — PRÓXIMO
+## Sprint 2 — EN CURSO
 
 | Componente | Asignado a | Estado |
 |---|---|---|
-| Hero | Ana Belén | ⏳ POR HACER |
-| About | Cintia | ⏳ POR HACER |
-| Challenges | Paula | ⏳ POR HACER |
-| Ally | Paula | ⏳ POR HACER |
-| Impact | Paula | ⏳ POR HACER |
+| Hero | Ana Belén | ✅ HECHO |
+| About | Cintia | ✅ HECHO |
+| Challenges | Paula | ✅ HECHO |
+| Ally | Paula | ✅ HECHO |
+| Impact | Paula | ✅ HECHO |
+| Sectionseven.astro | Jessica | ✅ HECHO |
+| Sectioneight.astro  | Jessica | ✅ HECHO | 
+| Sectionnine.astro  | Jessica | ✅ HECHO |
 
 ---
 
 ## Sprint 3 — FINAL
 
 | Componente | Asignado a | Estado |
-|---|---|---|
-| Ecosystem | Jessica | ⏳ POR HACER |
-| Partners | Jessica | ⏳ POR HACER |
+
+
 
 ---
 
