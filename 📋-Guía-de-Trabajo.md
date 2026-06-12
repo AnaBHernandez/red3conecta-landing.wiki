@@ -3,9 +3,16 @@
 ## 1. Primera Vez — Clonar el Repo
 
 ```bash
+# 1. Clonar el repositorio
 git clone https://github.com/AnaBHernandez/red3conecta-landing.git
+
+# 2. Entrar en la carpeta (¡Fíjate en el espacio!)
 cd red3conecta-landing
+
+# 3. Cambiar a la rama de trabajo
 git checkout landing-page
+
+# 4. Instalar todas las librerías necesarias
 npm install
 ```
 
