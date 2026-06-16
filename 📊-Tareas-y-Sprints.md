@@ -24,11 +24,11 @@
 ## Sprint 3 — 📋 MEJORAS, QA Y DEPLOY
 | ID | Tarea | Asignado | Estado |
 |---|---|---|---|
-| #18 | Migración i18n (ca.json mejorado) | Equipo | ⏳ EN CURSO |
-| #31 | Mejoras de Estilos Dinámicos | Equipo | ⏳ EN CURSO |
-| #26 | Gestión de Recursos de Marca | Paula | ⏳ SIGUIENTE |
-| #27 | Git Merges + Deploy Netlify | Ana Belén | ⏳ SIGUIENTE |
-| #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | 🔍 EN REVISIÓN |
+| #18 | Migración i18n (ca.json mejorado) | Equipo |  ✅ HECHO |
+| #31 | Mejoras de Estilos Dinámicos | Equipo |  ✅ HECHO |
+| #26 | Gestión de Recursos de Marca | Paula | ⏳ REVISIÓN |
+| #27 | Git Merges + Deploy Netlify | Ana Belén |  ✅ HECHO |
+| #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén |  ✅ HECHO|
 
 ---
 
