@@ -1,5 +1,3 @@
-# 📋 Tareas y Sprints
-
 ## Sprint 1 — ✅ TERMINADO
 | ID | Componente | Asignado | Estado |
 |---|---|---|---|
