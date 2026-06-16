@@ -1,5 +1,3 @@
-# 🌐 i18n — Guía Completa por Componente
-
 Cada estudiante copia su sección y sigue los pasos.
 
 ---
