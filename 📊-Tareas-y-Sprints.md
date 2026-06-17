@@ -24,21 +24,37 @@
 ## Sprint 3 — 📋 MEJORAS, QA Y DEPLOY
 | ID | Tarea | Asignado | Estado |
 |---|---|---|---|
-| #18 | Migración i18n (ca.json mejorado) | Equipo |  ✅ HECHO |
-| #31 | Mejoras de Estilos Dinámicos | Equipo |  ✅ HECHO |
+| #18 | Migración i18n (ca.json mejorado) | Equipo | ✅ HECHO |
+| #31 | Mejoras de Estilos Dinámicos | Equipo | ✅ HECHO |
 | #26 | Gestión de Recursos de Marca | Paula | ⏳ REVISIÓN |
-| #27 | Git Merges + Deploy Netlify | Ana Belén |  ✅ HECHO |
-| #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén |  ✅ HECHO|
+| #27 | Git Merges + Deploy Netlify | Ana Belén | ✅ HECHO |
+| #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | ✅ HECHO |
+| #33 | Responsive: Media Queries por Componente | Equipo | 🔜 TODO |
+| #34 | Fix: Overflow Horizontal Global | Ana Belén | 🔜 TODO |
+| #35 | Fix: footer__glow Overflow | Cintia | 🔜 TODO |
+| #36 | Fix: carousel-track Overflow | Jessica | 🔜 TODO |
 
 ---
 
-## ✅ Criterios DoD (Todos los componentes)
-✅ Responsive (desktop + móvil ≤375px)  
-✅ WCAG AA confirmado  
-✅ 100% textos migrados a ca.json  
-✅ CSS Puro, sin frameworks  
-✅ npm run build sin errores  
+## 📋 Detalle Tareas Nuevas Sprint 3
 
----
+### #33 — Responsive: Media Queries por Componente
+**Breakpoints: a consensuar en daily · Mobile First**
 
-**Última actualización:** Junio 2026 | **Ana Belén Hernández (Scrum Master)**
+| Componente | Asignado | Estado |
+|---|---|---|
+| Navbar.astro | Ana Belén | 🔜 TODO |
+| Hero.astro | Ana Belén | ✅ HECHO |
+| Footer.astro | Cintia | 🔜 TODO |
+| About.astro | Cintia | 🔜 TODO |
+| Sectionseven.astro | Jessica | 🔜 TODO |
+| Sectioneight.astro | Jessica | 🔜 TODO |
+| Sectionnine.astro | Jessica | 🔜 TODO |
+| Sectionfour.astro | Paula | 🔜 TODO |
+| Sectionfive.astro | Paula | 🔜 TODO |
+| Sectionsix.astro | Paula | 🔜 TODO |
+
+**DoD:**
+- [ ] Móvil ≤375px funciona
+- [ ] Tablet 768px funciona
+-
