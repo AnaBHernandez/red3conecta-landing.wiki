@@ -1,5 +1,6 @@
-Checklist obligatorio antes de hacer `git push origin landing-page`.
+# 🔍 Red3Conecta — Checklist de Calidad
 
+Checklist obligatorio antes de hacer `git push origin landing-page`.  
 **Responsable:** Cada desarrollador valida su componente.  
 **Cuándo:** Después de terminar el componente, antes de push.
 
@@ -30,7 +31,7 @@ Antes de `git push`, verifica:
 - [ ] `npm run dev` sin advertencias
 - [ ] CSS Puro (sin Tailwind/Bootstrap/Sass)
 - [ ] Variables desde `:root`
-- [ ] Código limpio, sin comentarios innecesarios
+- [ ] Comentarios pedagógicos incluidos (línea a línea, nivel bootcamp)
 
 ---
 
@@ -84,6 +85,9 @@ npm install
 ## 🚀 Pasos Finales (Antes de Push)
 
 ```bash
+# 0. PRIMERO: traer cambios del equipo
+git pull origin landing-page
+
 # 1. Verificar todo
 npx tsc --noEmit
 npm run build
@@ -102,6 +106,7 @@ git push origin landing-page
 ## 🛡️ Notas Importantes
 
 - Si hay "vulnerabilidades de severidad alta" en `npm audit`, pero `npm run build` funciona correctamente, el proyecto es estable.
+- `git pull` SIEMPRE antes de push — evita conflictos con el equipo.
 - Siempre ejecuta `npm run build` antes de cualquier push.
 - Cualquier duda: pregunta a Ana Belén.
 
