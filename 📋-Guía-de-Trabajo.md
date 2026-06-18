@@ -100,5 +100,3 @@ Estructura: `tipo(alcance): descripción breve`
 | `style` | Cambios CSS sin afectar lógica |
 | `docs` | Documentación y Wiki |
 | `chore` | Mantenimiento, npm, config |
-
-**Ejemplos:**
