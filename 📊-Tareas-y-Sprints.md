@@ -53,12 +53,3 @@
 | Sectionfour.astro | Paula | ✅ HECHO|
 | Sectionfive.astro | Paula | ✅ HECHO|
 | Sectionsix.astro | Paula | ✅ HECHO|
-
-MÓVIL
-  @media (max-width: 450px) {
-
-TABLET 
-@media (min-width: 600px) {
-
-DESKTOP 
-  @media (min-width: 1024px) {
