@@ -6,12 +6,11 @@ Documentación técnica obligatoria para el equipo de desarrollo.
 
 ## 🔗 Índice
 
-
-1. **[QA y Validación](#)** — Cómo validar antes de push
-2. **[Guía de Integración i18n](#)** — Integración idiomas
-3. **[Tareas y Sprints](#)** — Qué hacer en cada sprint
-4. **[Guía de Trabajo](#)** — Cómo trabajar en landing-page
-5. **[Deploy en Vercel](#)** — Cómo desplegar en Vercel (Production)
+1. **[QA y Validación](#qa-funcional-y-politica-de-trazabilidad)**
+2. **[Guía de Integración i18n](#estrategia-i18n-catalan-100)**
+3. **[Tareas y Sprints](#tablero-de-tareas-y-sprints)**
+4. **[Guía de Trabajo](#guia-de-ramas-y-entorno-de-trabajo)**
+5. **[Deploy en Vercel](#🚀-despliegue-en-vercel-production)**
 
 ---
 
