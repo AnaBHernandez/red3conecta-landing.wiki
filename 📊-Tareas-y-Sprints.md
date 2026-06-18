@@ -29,10 +29,10 @@
 | #26 | Gestión de Recursos de Marca | Paula | ⏳ REVISIÓN |
 | #27 | Git Merges + Deploy Netlify | Ana Belén | ✅ HECHO |
 | #32 | Estrategia de Calidad: QA, Accesibilidad y WCAG AA | Ana Belén | ✅ HECHO |
-| #33 | Responsive: Media Queries por Componente | Equipo | 🔜 TODO |
-| #34 | Fix: Overflow Horizontal Global | Ana Belén | 🔜 TODO |
-| #35 | Fix: footer__glow Overflow | Cintia | 🔜 TODO |
-| #36 | Fix: carousel-track Overflow | Jessica | 🔜 TODO |
+| #33 | Responsive: Media Queries por Componente | Equipo | ✅ HECHO |
+| #34 | Fix: Overflow Horizontal Global | Ana Belén | ✅ HECHO |
+| #35 | Fix: footer__glow Overflow | Cintia | ✅ HECHO |
+| #36 | Fix: carousel-track Overflow | Jessica | ✅ HECHO |
 
 ---
 
@@ -43,18 +43,22 @@
 
 | Componente | Asignado | Estado |
 |---|---|---|
-| Navbar.astro | Ana Belén | 🔜 TODO |
+| Navbar.astro | Ana Belén | ✅ HECHO |
 | Hero.astro | Ana Belén | ✅ HECHO |
-| Footer.astro | Cintia | 🔜 TODO |
-| About.astro | Cintia | 🔜 TODO |
-| Sectionseven.astro | Jessica | 🔜 TODO |
-| Sectioneight.astro | Jessica | 🔜 TODO |
-| Sectionnine.astro | Jessica | 🔜 TODO |
-| Sectionfour.astro | Paula | 🔜 TODO |
-| Sectionfive.astro | Paula | 🔜 TODO |
-| Sectionsix.astro | Paula | 🔜 TODO |
+| Footer.astro | Cintia | ✅ HECHO |
+| About.astro | Cintia | ✅ HECHO|
+| Sectionseven.astro | Jessica | ✅ HECHO|
+| Sectioneight.astro | Jessica | ✅ HECHO|
+| Sectionnine.astro | Jessica |✅ HECHO|
+| Sectionfour.astro | Paula | ✅ HECHO|
+| Sectionfive.astro | Paula | ✅ HECHO|
+| Sectionsix.astro | Paula | ✅ HECHO|
 
-**DoD:**
-- [ ] Móvil ≤375px funciona
-- [ ] Tablet 768px funciona
--
+MÓVIL
+  @media (max-width: 450px) {
+
+TABLET 
+@media (min-width: 600px) {
+
+DESKTOP 
+  @media (min-width: 1024px) {
