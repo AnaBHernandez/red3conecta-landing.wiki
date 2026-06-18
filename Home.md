@@ -6,11 +6,11 @@ Documentación técnica obligatoria para el equipo de desarrollo.
 
 ## 🔗 Índice
 
-1. **[QA y Validación](#[qa-funcional-y-politica-de-trazabilidad](https://github.com/AnaBHernandez/red3conecta-landing/wiki/%F0%9F%9A%80-Deploy-en-Vercel))**
-2. **[Guía de Integración i18n](#estrategia-i18n-catalan-100)**
-3. **[Tareas y Sprints](#tablero-de-tareas-y-sprints)**
-4. **[Guía de Trabajo](#guia-de-ramas-y-entorno-de-trabajo)**
-5. **[Deploy en Vercel](#🚀-despliegue-en-vercel-production)**
+1. **[QA y Validación](https://github.com/AnaBHernandez/red3conecta-landing/wiki/✅-QA-y-Validación)**
+2. **[Guía de Integración i18n](https://github.com/AnaBHernandez/red3conecta-landing/wiki/🌐-Guía-de-Integración-i18n)**
+3. **[Tareas y Sprints](https://github.com/AnaBHernandez/red3conecta-landing/wiki/📊-Tareas-y-Sprints)**
+4. **[Guía de Trabajo](https://github.com/AnaBHernandez/red3conecta-landing/wiki/📋-Guía-de-Trabajo)**
+5. **[Deploy en Vercel](https://github.com/AnaBHernandez/red3conecta-landing/wiki/🚀-Deploy-en-Vercel)**
 
 ---
 
