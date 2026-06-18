@@ -6,7 +6,7 @@ Documentación técnica obligatoria para el equipo de desarrollo.
 
 ## 🔗 Índice
 
-1. **[QA y Validación](#qa-funcional-y-politica-de-trazabilidad)**
+1. **[QA y Validación](#[qa-funcional-y-politica-de-trazabilidad](https://github.com/AnaBHernandez/red3conecta-landing/wiki/%F0%9F%9A%80-Deploy-en-Vercel))**
 2. **[Guía de Integración i18n](#estrategia-i18n-catalan-100)**
 3. **[Tareas y Sprints](#tablero-de-tareas-y-sprints)**
 4. **[Guía de Trabajo](#guia-de-ramas-y-entorno-de-trabajo)**
