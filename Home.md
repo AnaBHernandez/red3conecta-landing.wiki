@@ -6,10 +6,12 @@ Documentación técnica obligatoria para el equipo de desarrollo.
 
 ## 🔗 Índice
 
-1. **[Guía de Trabajo](#)** — Cómo trabajar en landing-page
-2. **[Tareas y Sprints](#)** — Qué hacer en cada sprint
-3. **[Bitácora del Proyecto](#)** — Hitos completados
-4. **[QA y Validación](#)** — Cómo validar antes de push
+
+1. **[QA y Validación](#)** — Cómo validar antes de push
+2. **[Guía de Integración i18n](#)** — Integración idiomas
+3. **[Tareas y Sprints](#)** — Qué hacer en cada sprint
+4. **[Guía de Trabajo](#)** — Cómo trabajar en landing-page
+5. **[Deploy en Vercel](#)** — Cómo desplegar en Vercel (Production)
 
 ---
 
