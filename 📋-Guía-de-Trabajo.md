@@ -100,3 +100,20 @@ Estructura: `tipo(alcance): descripción breve`
 | `style` | Cambios CSS sin afectar lógica |
 | `docs` | Documentación y Wiki |
 | `chore` | Mantenimiento, npm, config |
+
+# 7. CLI Cheatsheet - Red3Conecta
+
+### Gestión de Repositorio (Git)
+* `git branch`: Ver rama actual.
+* `git checkout <rama>`: Cambiar de rama.
+* `git add <archivo>`: Preparar archivo para commit.
+* `git commit -m "feat/fix/style: mensaje"`: Guardar cambios (solo inglés).
+* `git push origin <rama>`: Enviar cambios al repositorio remoto.
+* `git merge <rama>`: Integrar rama en la actual.
+
+### Gestión de Automatización (GitHub CLI)
+* `gh auth login`: Autenticar terminal con GitHub.
+* `gh run list`: Listar ejecuciones de workflows.
+* `gh run view <id> --log`: Ver logs de una ejecución específica.
+* `gh run download <id> --name logs`: Descargar logs de una ejecución.
+* `gh run delete <id>`: Eliminar una ejecución de workflow.
