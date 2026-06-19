@@ -104,16 +104,19 @@ Estructura: `tipo(alcance): descripción breve`
 # 7. CLI Cheatsheet - Red3Conecta
 
 ### Gestión de Repositorio (Git)
-* `git branch`: Ver rama actual.
-* `git checkout <rama>`: Cambiar de rama.
-* `git add <archivo>`: Preparar archivo para commit.
-* `git commit -m "feat/fix/style: mensaje"`: Guardar cambios (solo inglés).
-* `git push origin <rama>`: Enviar cambios al repositorio remoto.
-* `git merge <rama>`: Integrar rama en la actual.
+* `git branch`: Ver rama actual y lista de ramas.
+* `git checkout <branch>`: Cambiar de rama (ej. `git checkout landing-page`).
+* `git checkout -b <branch>`: Crear y cambiar a una nueva rama.
+* `git add .`: Preparar todos los cambios para commit.
+* `git commit -m "feat: short description"`: Guardar cambios (commits en inglés).
+* `git push origin <branch>`: Enviar cambios al repositorio remoto.
+* `git pull origin <branch>`: Descargar cambios del repositorio remoto.
+* `git merge <branch>`: Integrar rama origen en la rama actual.
+* `git status`: Ver estado de los archivos (modificados/staged).
 
 ### Gestión de Automatización (GitHub CLI)
 * `gh auth login`: Autenticar terminal con GitHub.
-* `gh run list`: Listar ejecuciones de workflows.
-* `gh run view <id> --log`: Ver logs de una ejecución específica.
-* `gh run download <id> --name logs`: Descargar logs de una ejecución.
-* `gh run delete <id>`: Eliminar una ejecución de workflow.
+* `gh run list`: Listar ejecuciones de workflows recientes.
+* `gh run view <id> --log`: Ver logs de una ejecución específica (sin descargar).
+* `gh run download <id> --name logs`: Descargar logs.
+* `gh run delete <id>`: Eliminar una ejecución de workflow fallida o antigua.
